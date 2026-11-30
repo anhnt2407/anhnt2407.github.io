@@ -6,6 +6,34 @@ permalink: /news/
 author_profile: true
 ---
 
+<p class="news-date">November 27, 2026</p>
+
+## Quantifying the Dependability of CXL Memory Pools with Stochastic Reward Nets in *IEEE Access*
+
+A new open-access article in *IEEE Access*, written with colleagues at HUIT and Konkuk University, asks what happens to availability when cloud servers share memory through Compute Express Link (CXL). A CXL memory pool lets servers draw on shared memory, which ties every host to common fabric and memory components. Earlier CXL pooling studies quantified latency and cost and treated failures qualitatively, with no failure rates or availability measures for the pool. The article builds a stochastic reward net (SRN) that treats capacity, errors and memory-access performance in one model, so that a pooling decision can be judged against explicit availability, delay and blocking requirements.
+
+<figure>
+  <img src="/images/news/261127/cxl-memory-pool-srn-cover.webp" alt="A bright white server room with tall windows, a central white rack holding a grid of green memory modules with its lowest module glowing amber, four server racks around it joined to the central rack by glowing cyan cables that pass through two translucent green boxes on the floor, and a frosted rounded panel holding a row of five glowing cubes" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: a shared CXL memory pool serving several hosts through a redundant pair of fabric units, with one pool region carrying a latent error and requests waiting in a finite queue.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- A **stochastic reward net of a CXL memory pool** with three subnets, for pool regions, fabric units and local memory regions. It covers **latent memory errors with load-dependent onset and clearance**, **failures and restoration of memory regions and fabric units, including common-cause fabric failures**, and a **finite request queue** attached to each marking.
+- **Three availability levels** that separate what a pool can offer: sufficient accessible **capacity**, capacity with the admitted mean **delay** inside a threshold, and both with an optional **blocking** threshold, the last one called service availability. Stationary rewards also give delay percentiles, throughput and blocking probability.
+- **Verification of the implementation** by an independent solver that shares no code with the SRN engine and covers 3,311 configurations, by a discrete-event simulation, and by an exact joint chain of marking and queue length for the time-scale decoupling between nanosecond memory accesses and hour-scale component events.
+- **Scenario analyses** of fabric dependence, pooled fraction, delay and blocking thresholds, latent-error clearance and failure-domain size, plus a provisioning search and an adaptive clearance schedule compared with a tuned constant rate.
+
+### Why this matters
+
+- **Under aggressive pooling, availability follows fabric redundancy.** With eight hosts, a pooled fraction of 0.8, a mean fabric operating time of 50,000 hours and no blocking threshold, the single-fabric configuration with daily clearance reaches 4.097 nines, while the dual-fabric configuration with six-hourly clearance reaches 8.194 nines under independent fabric failures. The dependence persisted across every queueing variant examined. It weakens when fabric units share causes: with a common-cause fraction of 0.01 the dual-fabric configuration falls to 6.391 nines, so leaving common causes out makes dual-fabric results optimistic.
+- **Results close to a threshold are fragile.** In the paper's tight-delay scenario (eight hosts, pooled fraction 0.8, two fabric units, a 180 ns delay threshold, daily clearance) availability is 2.750 nines under the reference channel mapping and 5.025 nines when the channel count is rounded up. The channel mapping, service-time variability and arrival burstiness can shift a threshold-dependent result by several nines, so the paper recommends reading such nines together with the margins of the markings around the threshold.
+- **A blocking requirement changes the answer.** It lowers the largest feasible pooled fraction in the design search, and under a one percent blocking threshold it moves the dominant cause of unavailability from the fabric to pool region failures in aggressive pooling. Faster clearance of latent errors raises availability, but adaptive clearance saves much less against a well-tuned constant rate than against a peak-sized one: for the assumed sinusoidal daily trace, 29.7 percent of the clearance intensity against the peak-sized rate and 8.1 percent against the tuned rate.
+- **Every result is a conditional what-if statement.** All rates are scenario assumptions drawn from non-CXL proxy studies, and restored capacity implies no recovery of application data. The agreement of the solver and the simulation verifies the implementation without validating it against deployed hardware, and the capacity reduction is an accounting assumption, not a measured saving. Calibration with error logs, incident records and request traces is the next step the paper names.
+
+**Publication record:** Published online on November 27, 2026 in *IEEE Access* as open access, in early access ahead of volume assignment ([DOI](https://doi.org/10.1109/ACCESS.2026.3758292), [IEEE Xplore](https://ieeexplore.ieee.org/document/11816077)).
+
+---
 <p class="news-date">August 28, 2026</p>
 
 ## Sizing Decoy Servers and IP Shuffling Together: A Stochastic Petri Net Study in *IEEE Access*
