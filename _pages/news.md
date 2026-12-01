@@ -189,7 +189,7 @@ We are pleased to share a new open-access article in *Advanced Intelligent Syste
 - A public abstract summary indexed alongside the DOI reports roughly **88%** success at **30 Lx** and almost **94%** at **300 Lx**, while plain DDPG stabilizes near **70%** and unseen-maze transfer drops only about **3 points**.
 - The published abstract also states that deployment processes depth frames at **10 Hz** on a single **RTX 4070**, suggesting the method is practical not only in simulation but also as an affordable indoor autonomy pipeline.
 
-**Publication record:** Published online on February 22, 2026 in *Advanced Intelligent Systems* as open access, article e202500636 ([DOI](https://doi.org/10.1002/aisy.202500636), [Wiley article](https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500636), [code repository](https://github.com/uiseoklee/VAEplusDDPG)).
+**Publication record:** Published online on February 22, 2026 in *Advanced Intelligent Systems* as open access, Volume 8, Issue 5, article e202500636 ([DOI](https://doi.org/10.1002/aisy.202500636), [Wiley article](https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500636), [code repository](https://github.com/uiseoklee/VAEplusDDPG)).
 
 ---
 <p class="news-date">December 31, 2025</p>
@@ -242,32 +242,6 @@ We are pleased to share the publication of **S-iNAS** in the *Journal of Network
 - The paper turns these trade-offs into actionable guidance for tuning storage services in industrial workflows and digital twin ecosystems.
 
 **Publication record:** Published online on December 5, 2025 in *Journal of Network and Systems Management*, Volume 34, Article 34 ([DOI](https://doi.org/10.1007/s10922-025-10005-6), [Springer article](https://link.springer.com/article/10.1007/s10922-025-10005-6)).
-
----
-<p class="news-date">November 1, 2025</p>
-
-## Energy-Aware Kubernetes Autoscaling for Microservices
-
-Our recent article in the *Journal of Network and Computer Applications* studies Kubernetes autoscaling from a more useful engineering perspective: not only whether a deployment stays responsive, but whether it does so without wasting electrical power. This is especially important for cloud and edge platforms that must balance service quality, infrastructure cost, and sustainability at the same time.
-
-<figure>
-  <img src="/images/news/251101/kubernetes-gspn-cover.webp" alt="Scientific illustration of energy-aware Kubernetes autoscaling for microservices" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: balancing response time and energy use with GSPN-based analysis.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Builds a Generalized Stochastic Petri Net (GSPN) model for Kubernetes-orchestrated microservices that jointly represents Horizontal Pod Autoscaling (HPA), Cluster Autoscaling (CA), application behavior, and infrastructure capacity.
-- Introduces the **Energy-Response Time Weighted Product (ERWP)** metric to evaluate performance and energy efficiency together rather than in isolation.
-- Uses sensitivity analysis and realistic case studies to reveal which autoscaling parameters most strongly influence energy use, throughput, and response time.
-
-### Why this matters
-
-- The publisher abstract reports that higher autoscaling thresholds under low workloads can reduce electrical consumption by about **32%** without materially hurting performance.
-- Under high arrival-rate conditions, the same choice can still cut consumption by about **37%**, but at the cost of a **175%** increase in response time.
-- The result is a concrete workload-aware guide for tuning Kubernetes deployments instead of relying on heuristic trial and error.
-
-**Publication record:** Published in November 2025 in *Journal of Network and Computer Applications*, Volume 243, Article 104287 ([DOI](https://doi.org/10.1016/j.jnca.2025.104287), [ScienceDirect article](https://www.sciencedirect.com/science/article/abs/pii/S1084804525001845)).
 
 ---
 <p class="news-date">October 14, 2025</p>
@@ -478,7 +452,33 @@ This MetaCom 2025 paper introduces **PGELU**, a parametric GELU variant designed
 **Publication record:** Published on August 27, 2025 in the *Proceedings of the 2025 International Conference on Metaverse Computing, Networking and Applications (MetaCom)* ([DOI](https://doi.org/10.1109/metacom65502.2025.00044), [MetaCom proceedings](https://ieeexplore.ieee.org/xpl/conhome/1850969/all-proceedings)).
 
 ---
-<p class="news-date">August 1, 2025</p>
+<p class="news-date">August 17, 2025</p>
+
+## Energy-Aware Kubernetes Autoscaling for Microservices
+
+Our recent article in the *Journal of Network and Computer Applications* studies Kubernetes autoscaling from a more useful engineering perspective: not only whether a deployment stays responsive, but whether it does so without wasting electrical power. This is especially important for cloud and edge platforms that must balance service quality, infrastructure cost, and sustainability at the same time.
+
+<figure>
+  <img src="/images/news/251101/kubernetes-gspn-cover.webp" alt="Scientific illustration of energy-aware Kubernetes autoscaling for microservices" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: balancing response time and energy use with GSPN-based analysis.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Builds a Generalized Stochastic Petri Net (GSPN) model for Kubernetes-orchestrated microservices that jointly represents Horizontal Pod Autoscaling (HPA), Cluster Autoscaling (CA), application behavior, and infrastructure capacity.
+- Introduces the **Energy-Response Time Weighted Product (ERWP)** metric to evaluate performance and energy efficiency together rather than in isolation.
+- Uses sensitivity analysis and realistic case studies to reveal which autoscaling parameters most strongly influence energy use, throughput, and response time.
+
+### Why this matters
+
+- The publisher abstract reports that higher autoscaling thresholds under low workloads can reduce electrical consumption by about **32%** without materially hurting performance.
+- Under high arrival-rate conditions, the same choice can still cut consumption by about **37%**, but at the cost of a **175%** increase in response time.
+- The result is a concrete workload-aware guide for tuning Kubernetes deployments instead of relying on heuristic trial and error.
+
+**Publication record:** Published online on August 17, 2025 in the November 2025 volume of *Journal of Network and Computer Applications*, Volume 243, Article 104287 ([DOI](https://doi.org/10.1016/j.jnca.2025.104287), [ScienceDirect article](https://www.sciencedirect.com/science/article/abs/pii/S1084804525001845)).
+
+---
+<p class="news-date">May 22, 2025</p>
 
 ## Queueing-Theoretic Performance Design for Cloud-Edge-Sensor Data Harvesting
 
@@ -501,7 +501,7 @@ Published in *ICT Express*, this paper studies how cloud-edge-sensor infrastruct
 - The paper is positioned around precision agriculture, where real-time sensing quality directly affects downstream decisions.
 - At the same time, the abstract notes that the framework is versatile enough to inform broader IoT scenarios that need efficient real-time analysis and resource management.
 
-**Publication record:** Published in August 2025 in *ICT Express*, Volume 11, Issue 4, Pages 597-602 ([DOI](https://doi.org/10.1016/j.icte.2025.04.017), [ScienceDirect article](https://www.sciencedirect.com/science/article/pii/S2405959525000621)).
+**Publication record:** Published online on May 22, 2025 in *ICT Express*, Volume 11, Issue 4, Pages 597-602 ([DOI](https://doi.org/10.1016/j.icte.2025.04.017), [ScienceDirect article](https://www.sciencedirect.com/science/article/pii/S2405959525000621)).
 
 ---
 <p class="news-date">May 19, 2025</p>
@@ -608,63 +608,6 @@ Container migration is one of the key mechanisms that allows cloud and edge serv
 **Publication record:** Published on February 5, 2025 in *Computing*, Volume 107, Article 64 ([DOI](https://doi.org/10.1007/s00607-025-01423-0), [Springer article](https://link.springer.com/article/10.1007/s00607-025-01423-0)).
 
 ---
-<p class="news-date">February 1, 2025</p>
-
-## Transactional Dynamics in Hyperledger Fabric
-
-We are pleased to highlight a new *ICT Express* publication on permissioned blockchain performance. The paper models transaction processing in **Hyperledger Fabric** using Stochastic Petri Nets, with the goal of helping administrators understand how configuration choices affect response time, throughput, and resource efficiency before deployment decisions become expensive.
-
-<figure>
-  <img src="/images/news/250205/hyperledger-cover.webp" alt="Scientific illustration of permissioned blockchain transactional dynamics and SPN performance modeling" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: SPN-based analysis of transactional flow, response time, and throughput.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Develops an SPN-based transaction-flow model for permissioned Hyperledger Fabric environments.
-- Uses sensitivity analysis to identify the configuration factors that most strongly affect mean response time and throughput.
-- Validates the model against system behavior and provides a pre-deployment tool for more disciplined performance planning.
-
-### Why this matters
-
-- The ScienceDirect abstract reports a **95% confidence interval** for response-time analysis using the proposed model.
-- Case studies show that block size can change throughput and response time by as much as **200%**, making configuration discipline essential.
-- This turns the paper into a practical operations guide for enterprise blockchain administrators rather than a purely theoretical analysis.
-
-**Publication record:** Published in February 2025 in *ICT Express*, Volume 11, Issue 1, Pages 87-92 ([DOI](https://doi.org/10.1016/j.icte.2024.10.009), [ScienceDirect article](https://www.sciencedirect.com/science/article/pii/S2405959524001383)).
-
----
-<p class="news-date">February 1, 2025</p>
-
-## Multi-Region IoT Disaster Detection with Stochastic Modeling
-
-This *ICT Express* publication studies disaster detection as a geographically distributed systems problem rather than a single-site sensing setup. By combining LoRaWAN-oriented communication assumptions with cloud and fog resources, the paper examines how multi-region monitoring can be modeled before infrastructure is deployed at scale.
-
-<figure>
-  <img src="/images/news/250201/disaster-detection-cover.webp" alt="Scientific illustration of multi-region IoT disaster detection with cloud-fog monitoring" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: LoRaWAN-aware stochastic models for cloud-fog monitoring across multiple regions.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Presents stochastic models for IoT disaster detection across **multiple geographic areas** using LoRaWAN, fog, and cloud resources.
-- Uses **Stochastic Petri Nets** to analyze key performance indicators such as average response time and utilization.
-- Positions the models as a planning tool for cost-efficient server and processing-capacity design.
-
-### Why this matters
-
-- The ScienceDirect highlights report that additional processing cores reduce **mean response time** and improve throughput.
-- The abstract also frames the work around financial and technical barriers to building cost-effective automated systems in high-risk and secluded areas.
-- This makes the paper directly relevant to resilient disaster-monitoring infrastructure, especially when coverage must extend beyond a single location.
-
-<figure>
-  <img src="/images/news/240914/IoT_Disaster_Detection_System_and_Stochastic_Models.png" alt="IoT Disaster Detection System and Stochastic Modeling" width="900" loading="lazy" decoding="async">
-  <figcaption>Technical model detail: IoT disaster detection system and stochastic modeling structure.</figcaption>
-</figure>
-
-**Publication record:** Published in February 2025 in *ICT Express*, Volume 11, Issue 1, Pages 34-40 ([DOI](https://doi.org/10.1016/j.icte.2024.09.005), [ScienceDirect article](https://www.sciencedirect.com/science/article/pii/S2405959524001085)).
-
----
 <p class="news-date">January 21, 2025</p>
 
 ## mhmcTD3: Multi-Head DRL with Memory for End-to-End Navigation
@@ -700,6 +643,32 @@ This TechRxiv preprint presents **mhmcTD3**, a multi-head actor-critic reinforce
 </div>
 
 **Publication record:** Posted on January 21, 2025 on *TechRxiv* ([DOI](https://doi.org/10.36227/techrxiv.173747402.29145488/v1)).
+
+---
+<p class="news-date">January 16, 2025</p>
+
+## Internet of Medical Things Performability Analysis
+
+This *International Journal of Computer Applications in Technology* article studies the Internet of Medical Things as a performability problem. Medical sensing systems must remain available and responsive while handling constrained devices, edge/fog/cloud resources, and healthcare monitoring workflows that cannot tolerate avoidable bottlenecks.
+
+<figure>
+  <img src="/images/news/240101/internet-of-medical-things-cover.webp" alt="Scientific illustration of Internet of Medical Things performability analysis" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: medical sensors, edge/fog/cloud monitoring, queueing flows, and performability-oriented healthcare infrastructure.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Evaluates Internet of Medical Things infrastructure through a performability and performance-analysis lens.
+- Connects medical monitoring workloads with edge/fog/cloud capacity and service-continuity concerns.
+- Adds a healthcare IoT publication milestone to the News chronology.
+
+### Why this matters
+
+- Healthcare monitoring systems need both performance and dependability; one without the other is not enough.
+- Performability analysis helps identify bottlenecks before they affect medical information flows.
+- The post broadens the News page's IoT coverage beyond smart-city and industrial automation systems.
+
+**Publication record:** Published online on January 16, 2025 in the 2024 volume of *International Journal of Computer Applications in Technology*, Volume 75, Issue 1, pages 35-47 ([DOI](https://doi.org/10.1504/IJCAT.2024.144667), [Inderscience record](https://www.inderscience.com/info/inarticle.php?artid=144667)).
 
 ---
 <p class="news-date">December 12, 2024</p>
@@ -780,6 +749,32 @@ This KSAS Fall Conference paper addresses a key aerospace modeling problem: flig
 **Publication record:** Presented on November 13, 2024 in the *Proceedings of the Korean Society for Aeronautical & Space Sciences Fall Conference 2024* ([KSAS program record](https://ksas.or.kr/proceedings/2024b/data/2024%EB%85%84%EB%8F%84%20%EC%B6%94%EA%B3%84%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%28%EC%95%88%29%20v9.pdf)).
 
 ---
+<p class="news-date">November 8, 2024</p>
+
+## Transactional Dynamics in Hyperledger Fabric
+
+We are pleased to highlight a new *ICT Express* publication on permissioned blockchain performance. The paper models transaction processing in **Hyperledger Fabric** using Stochastic Petri Nets, with the goal of helping administrators understand how configuration choices affect response time, throughput, and resource efficiency before deployment decisions become expensive.
+
+<figure>
+  <img src="/images/news/250205/hyperledger-cover.webp" alt="Scientific illustration of permissioned blockchain transactional dynamics and SPN performance modeling" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: SPN-based analysis of transactional flow, response time, and throughput.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Develops an SPN-based transaction-flow model for permissioned Hyperledger Fabric environments.
+- Uses sensitivity analysis to identify the configuration factors that most strongly affect mean response time and throughput.
+- Validates the model against system behavior and provides a pre-deployment tool for more disciplined performance planning.
+
+### Why this matters
+
+- The ScienceDirect abstract reports a **95% confidence interval** for response-time analysis using the proposed model.
+- Case studies show that block size can change throughput and response time by as much as **200%**, making configuration discipline essential.
+- This turns the paper into a practical operations guide for enterprise blockchain administrators rather than a purely theoretical analysis.
+
+**Publication record:** Published online on November 8, 2024 in *ICT Express*, Volume 11, Issue 1, Pages 87-92 ([DOI](https://doi.org/10.1016/j.icte.2024.10.009), [ScienceDirect article](https://www.sciencedirect.com/science/article/pii/S2405959524001383)).
+
+---
 <p class="news-date">October 16, 2024</p>
 
 ## AAM Vehicle Digital Twin with ePropulsion and Software Integration
@@ -832,7 +827,64 @@ The ULoRA OpenReview submission explores a practical question in modern deep lea
 **Publication record:** Posted on October 4, 2024 as an *ICLR 2025 Conference withdrawn submission* on OpenReview ([OpenReview record](https://openreview.net/forum?id=bYsieh8LE2)).
 
 ---
-<p class="news-date">August 28, 2024</p>
+<p class="news-date">October 3, 2024</p>
+
+## PIND-UAM for Physics-Informed eVTOL Digital Twins
+
+This *Transportation Research Procedia* paper presents **PIND-UAM**, a physics-informed neural dynamics approach for boxed-wing eVTOL aircraft in UAM vehicle digital twins. The work connects neural modeling with physics structure so the digital twin can represent vehicle dynamics more credibly than a purely data-driven black box.
+
+<figure>
+  <img src="/images/news/240101/pind-uam-cover.webp" alt="Scientific illustration of physics-informed neural dynamics for boxed-wing eVTOL digital twins" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: boxed-wing eVTOL dynamics, physics-informed neural layers, aerodynamic flow, and digital-twin simulation surfaces.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Applies physics-informed neural dynamics to boxed-wing eVTOL aircraft modeling.
+- Positions the method inside a UAM vehicle digital twin workflow rather than as an isolated neural network.
+- Connects aerodynamic behavior, vehicle dynamics, and digital-twin representation for future mobility systems.
+
+### Why this matters
+
+- Digital twins for UAM need models that are both learnable from data and constrained by physical behavior.
+- Physics-informed dynamics can improve trust in twin behavior when flight-test data are limited or expensive.
+- This post completes the early-2024 digital-twin publication cluster alongside YOLOTransfer-DT and AAM-VDT.
+
+**Publication record:** Published online on October 3, 2024 in *Transportation Research Procedia*, Volume 80, pages 30-37 ([DOI](https://doi.org/10.1016/j.trpro.2024.09.005), [ScienceDirect record](https://www.sciencedirect.com/science/article/pii/S2352146524004438)).
+
+---
+<p class="news-date">September 12, 2024</p>
+
+## Multi-Region IoT Disaster Detection with Stochastic Modeling
+
+This *ICT Express* publication studies disaster detection as a geographically distributed systems problem rather than a single-site sensing setup. By combining LoRaWAN-oriented communication assumptions with cloud and fog resources, the paper examines how multi-region monitoring can be modeled before infrastructure is deployed at scale.
+
+<figure>
+  <img src="/images/news/250201/disaster-detection-cover.webp" alt="Scientific illustration of multi-region IoT disaster detection with cloud-fog monitoring" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: LoRaWAN-aware stochastic models for cloud-fog monitoring across multiple regions.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Presents stochastic models for IoT disaster detection across **multiple geographic areas** using LoRaWAN, fog, and cloud resources.
+- Uses **Stochastic Petri Nets** to analyze key performance indicators such as average response time and utilization.
+- Positions the models as a planning tool for cost-efficient server and processing-capacity design.
+
+### Why this matters
+
+- The ScienceDirect highlights report that additional processing cores reduce **mean response time** and improve throughput.
+- The abstract also frames the work around financial and technical barriers to building cost-effective automated systems in high-risk and secluded areas.
+- This makes the paper directly relevant to resilient disaster-monitoring infrastructure, especially when coverage must extend beyond a single location.
+
+<figure>
+  <img src="/images/news/240914/IoT_Disaster_Detection_System_and_Stochastic_Models.png" alt="IoT Disaster Detection System and Stochastic Modeling" width="900" loading="lazy" decoding="async">
+  <figcaption>Technical model detail: IoT disaster detection system and stochastic modeling structure.</figcaption>
+</figure>
+
+**Publication record:** Published online on September 12, 2024 in *ICT Express*, Volume 11, Issue 1, Pages 34-40 ([DOI](https://doi.org/10.1016/j.icte.2024.09.005), [ScienceDirect article](https://www.sciencedirect.com/science/article/pii/S2405959524001085)).
+
+---
+<p class="news-date">August 26, 2024</p>
 
 ## Efficient UAV Flights and Operational Performance in Delivery Services
 
@@ -860,7 +912,7 @@ This *IEEE Access* article examines UAV delivery as a battery-aware logistics sy
   <figcaption>Technical model detail: transport system with and without package transfer.</figcaption>
 </figure>
 
-**Publication record:** Published in *IEEE Access*, Volume 12, Pages 144544-144564 ([DOI](https://doi.org/10.1109/ACCESS.2024.3449283), [IEEE Xplore](https://ieeexplore.ieee.org/document/10646335)).
+**Publication record:** Published online on August 26, 2024 in *IEEE Access*, Volume 12, Pages 144544-144564 ([DOI](https://doi.org/10.1109/ACCESS.2024.3449283), [IEEE Xplore](https://ieeexplore.ieee.org/document/10646335)).
 
 ---
 <p class="news-date">July 29, 2024</p>
@@ -1108,30 +1160,56 @@ During the conference, I had the pleasure of meeting [Jin-Hee Cho](https://peopl
 </figure>
 
 ---
-<p class="news-date">April 1, 2024</p>
+<p class="news-date">April 26, 2024</p>
 
-## Aerial Computing with UAV Data Bridges
+## Event-Based Moving Target Defense with VM Migration
 
-This *ICT Express* article studies aerial computing as a way to extend mobile cloud computing with UAVs acting as data bridges. The contribution treats unmanned aerial vehicles as dependability-relevant infrastructure elements, not only as mobile carriers or isolated sensing platforms.
+This *IEEE Access* article studies moving target defense in cloud computing using virtual machine migration. The paper treats defense as a dynamic event-based mechanism: the system changes its attack surface over time, but those movements must be evaluated against migration overhead and service performance.
 
 <figure>
-  <img src="/images/news/240401/aerial-computing-uav-data-bridges-cover.webp" alt="Scientific illustration of UAV data bridges for aerial computing and mobile cloud dependability" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: UAVs relaying data between mobile users, edge stations, and cloud services through dependability-aware state transitions.</figcaption>
+  <img src="/images/news/240101/cloud-moving-target-defense-cover.webp" alt="Scientific illustration of event-based moving target defense with VM migration" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: VM migration, event-triggered moving target defense, and shielded cloud service continuity.</figcaption>
 </figure>
 
 ### What the paper contributes
 
-- Models UAV-assisted mobile cloud computing as an aerial data-bridge architecture.
-- Uses Markov-chain-based dependability quantification to evaluate how UAV bridges affect service continuity.
-- Connects mobile cloud performance with unmanned aerial systems and infrastructure reliability.
+- Models event-based moving target defense in cloud environments using VM migration.
+- Connects security adaptation with performance modeling so defense cost is visible.
+- Provides a quantitative view of how migration-based defense can reshape exposure while preserving service behavior.
 
 ### Why this matters
 
-- UAVs can expand connectivity, but they also introduce mobility, battery, and failure dynamics that must be modeled.
-- Dependability quantification helps determine when aerial relays improve the system and when they add operational risk.
-- This post adds the April 2024 aerial-computing publication into the News sequence.
+- Moving target defense is only useful if the infrastructure can absorb the migration overhead.
+- Performance modeling helps distinguish practical defense schedules from policies that protect security at the expense of service quality.
+- This post strengthens the News page's cloud-security and VM-migration coverage.
 
-**Publication record:** Published in April 2024 in *ICT Express*, Volume 10, Issue 2, pages 389-396 ([DOI](https://doi.org/10.1016/j.icte.2023.10.002), [ScienceDirect article](https://www.sciencedirect.com/science/article/pii/S2405959523001385)).
+**Publication record:** Published online on April 26, 2024 in *IEEE Access*, Volume 12, pages 165539-165554 ([DOI](https://doi.org/10.1109/ACCESS.2024.3393998), [IEEE Xplore record](https://ieeexplore.ieee.org/document/10506158)).
+
+---
+<p class="news-date">April 15, 2024</p>
+
+## Energy Consumption in Microservices Architectures
+
+This *IEEE Access* article reviews energy consumption in microservices architectures. It gives the microservices research line a systematic baseline: before new autoscaling, migration, or consolidation mechanisms can be evaluated fairly, the field needs a clear map of how energy is measured, modeled, and reduced.
+
+<figure>
+  <img src="/images/news/240101/microservices-energy-slr-cover.webp" alt="Scientific illustration of energy consumption evidence mapping in microservices architectures" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: microservice modules, energy measurement paths, and evidence clusters for a systematic review.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Surveys energy-consumption research across microservices architectures.
+- Organizes measurement, modeling, and optimization evidence into a structured view of the field.
+- Provides context for later work on energy-aware Kubernetes autoscaling and cloud microservice consolidation.
+
+### Why this matters
+
+- Microservices make systems easier to evolve, but they can also hide energy costs across many small services.
+- A systematic review helps researchers avoid duplicated effort and identify where measurement evidence is still weak.
+- This post adds the missing energy-focused review paper to the News archive as a dedicated story.
+
+**Publication record:** Published online on April 15, 2024 in *IEEE Access*, Volume 12, pages 186710-186729 ([DOI](https://doi.org/10.1109/ACCESS.2024.3389064), [IEEE Xplore record](https://ieeexplore.ieee.org/document/10498400)).
 
 ---
 <p class="news-date">February 23, 2024</p>
@@ -1186,110 +1264,6 @@ This *Cluster Computing* article focuses on how redundancy choices influence sma
 **Publication record:** Published online on February 20, 2024 in *Cluster Computing*, Volume 27, pages 6059-6079 ([DOI](https://doi.org/10.1007/s10586-023-04259-5), [Springer article](https://link.springer.com/article/10.1007/s10586-023-04259-5)).
 
 ---
-<p class="news-date">January 1, 2024</p>
-
-## Internet of Medical Things Performability Analysis
-
-This *International Journal of Computer Applications in Technology* article studies the Internet of Medical Things as a performability problem. Medical sensing systems must remain available and responsive while handling constrained devices, edge/fog/cloud resources, and healthcare monitoring workflows that cannot tolerate avoidable bottlenecks.
-
-<figure>
-  <img src="/images/news/240101/internet-of-medical-things-cover.webp" alt="Scientific illustration of Internet of Medical Things performability analysis" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: medical sensors, edge/fog/cloud monitoring, queueing flows, and performability-oriented healthcare infrastructure.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Evaluates Internet of Medical Things infrastructure through a performability and performance-analysis lens.
-- Connects medical monitoring workloads with edge/fog/cloud capacity and service-continuity concerns.
-- Adds a healthcare IoT publication milestone to the News chronology.
-
-### Why this matters
-
-- Healthcare monitoring systems need both performance and dependability; one without the other is not enough.
-- Performability analysis helps identify bottlenecks before they affect medical information flows.
-- The post broadens the News page's IoT coverage beyond smart-city and industrial automation systems.
-
-**Publication record:** Published in 2024 in *International Journal of Computer Applications in Technology*, Volume 75, Issue 1, pages 35-47 ([DOI](https://doi.org/10.1504/IJCAT.2024.144667), [Inderscience record](https://www.inderscience.com/info/inarticle.php?artid=144667)).
-
----
-<p class="news-date">January 1, 2024</p>
-
-## Event-Based Moving Target Defense with VM Migration
-
-This *IEEE Access* article studies moving target defense in cloud computing using virtual machine migration. The paper treats defense as a dynamic event-based mechanism: the system changes its attack surface over time, but those movements must be evaluated against migration overhead and service performance.
-
-<figure>
-  <img src="/images/news/240101/cloud-moving-target-defense-cover.webp" alt="Scientific illustration of event-based moving target defense with VM migration" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: VM migration, event-triggered moving target defense, and shielded cloud service continuity.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Models event-based moving target defense in cloud environments using VM migration.
-- Connects security adaptation with performance modeling so defense cost is visible.
-- Provides a quantitative view of how migration-based defense can reshape exposure while preserving service behavior.
-
-### Why this matters
-
-- Moving target defense is only useful if the infrastructure can absorb the migration overhead.
-- Performance modeling helps distinguish practical defense schedules from policies that protect security at the expense of service quality.
-- This post strengthens the News page's cloud-security and VM-migration coverage.
-
-**Publication record:** Published in 2024 in *IEEE Access*, Volume 12, pages 165539-165554 ([DOI](https://doi.org/10.1109/ACCESS.2024.3393998), [IEEE Xplore record](https://ieeexplore.ieee.org/document/10506158)).
-
----
-<p class="news-date">January 1, 2024</p>
-
-## Energy Consumption in Microservices Architectures
-
-This *IEEE Access* article reviews energy consumption in microservices architectures. It gives the microservices research line a systematic baseline: before new autoscaling, migration, or consolidation mechanisms can be evaluated fairly, the field needs a clear map of how energy is measured, modeled, and reduced.
-
-<figure>
-  <img src="/images/news/240101/microservices-energy-slr-cover.webp" alt="Scientific illustration of energy consumption evidence mapping in microservices architectures" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: microservice modules, energy measurement paths, and evidence clusters for a systematic review.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Surveys energy-consumption research across microservices architectures.
-- Organizes measurement, modeling, and optimization evidence into a structured view of the field.
-- Provides context for later work on energy-aware Kubernetes autoscaling and cloud microservice consolidation.
-
-### Why this matters
-
-- Microservices make systems easier to evolve, but they can also hide energy costs across many small services.
-- A systematic review helps researchers avoid duplicated effort and identify where measurement evidence is still weak.
-- This post adds the missing energy-focused review paper to the News archive as a dedicated story.
-
-**Publication record:** Published in 2024 in *IEEE Access*, Volume 12, pages 186710-186729 ([DOI](https://doi.org/10.1109/ACCESS.2024.3389064), [IEEE Xplore record](https://ieeexplore.ieee.org/document/10498400)).
-
----
-<p class="news-date">January 1, 2024</p>
-
-## PIND-UAM for Physics-Informed eVTOL Digital Twins
-
-This *Transportation Research Procedia* paper presents **PIND-UAM**, a physics-informed neural dynamics approach for boxed-wing eVTOL aircraft in UAM vehicle digital twins. The work connects neural modeling with physics structure so the digital twin can represent vehicle dynamics more credibly than a purely data-driven black box.
-
-<figure>
-  <img src="/images/news/240101/pind-uam-cover.webp" alt="Scientific illustration of physics-informed neural dynamics for boxed-wing eVTOL digital twins" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: boxed-wing eVTOL dynamics, physics-informed neural layers, aerodynamic flow, and digital-twin simulation surfaces.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Applies physics-informed neural dynamics to boxed-wing eVTOL aircraft modeling.
-- Positions the method inside a UAM vehicle digital twin workflow rather than as an isolated neural network.
-- Connects aerodynamic behavior, vehicle dynamics, and digital-twin representation for future mobility systems.
-
-### Why this matters
-
-- Digital twins for UAM need models that are both learnable from data and constrained by physical behavior.
-- Physics-informed dynamics can improve trust in twin behavior when flight-test data are limited or expensive.
-- This post completes the early-2024 digital-twin publication cluster alongside YOLOTransfer-DT and AAM-VDT.
-
-**Publication record:** Published in 2024 in *Transportation Research Procedia*, Volume 80, pages 30-37 ([DOI](https://doi.org/10.1016/j.trpro.2024.09.005), [ScienceDirect record](https://www.sciencedirect.com/science/article/pii/S2352146524004438)).
-
----
 
 <p class="news-date">December 20, 2023</p>
 
@@ -1315,6 +1289,32 @@ This *Aerospace* article presents an extended hierarchical kriging method for ae
 - The dedicated cover replaces a generic archive visual with a publication-specific aerospace illustration.
 
 **Publication record:** Published online on December 20, 2023 in *Aerospace*, Volume 11, Issue 1, Article 6 ([DOI](https://doi.org/10.3390/aerospace11010006), [MDPI article](https://www.mdpi.com/2226-4310/11/1/6)).
+
+---
+<p class="news-date">December 7, 2023</p>
+
+## Kubernetes Cloud-Fog Dependability and Power Quantification
+
+This *IEEE Access* article quantifies dependability and power consumption for Kubernetes-based cloud-fog continuum systems using a model-driven approach. The paper studies how containerized services behave across cloud, fog, and edge-like infrastructure while making both availability and energy visible in the analysis.
+
+<figure>
+  <img src="/images/news/230101/kubernetes-cloud-fog-dependability-cover.webp" alt="Scientific illustration of model-driven dependability and power consumption quantification in Kubernetes cloud-fog continuum systems" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: cloud-fog-edge service continuum, containerized workloads, dependability paths, and energy-aware system surfaces.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Quantifies dependability and power consumption for Kubernetes-based cloud-fog continuum infrastructure.
+- Uses model-driven analysis to evaluate service behavior across distributed compute layers.
+- Completes the 2023 dedicated News batch with a cloud-infrastructure systems article.
+
+### Why this matters
+
+- Cloud-fog systems must balance availability with energy consumption.
+- Kubernetes makes deployment flexible, but it also creates new modeling challenges across distributed layers.
+- The cover turns this infrastructure trade-off into a clear scientific visual.
+
+**Publication record:** Published online on December 7, 2023 in *IEEE Access*, Volume 11, pages 140826-140852 ([DOI](https://doi.org/10.1109/ACCESS.2023.3340195), [IEEE Xplore record](https://ieeexplore.ieee.org/document/10373755)).
 
 ---
 <p class="news-date">November 28, 2023</p>
@@ -1447,6 +1447,32 @@ This ICCAS 2023 paper presents **PIGD-TL**, a physics-informed generative dynami
 **Publication record:** Presented on October 17, 2023 at *ICCAS 2023 - 23rd International Conference on Control, Automation and Systems*, pages 590-595 ([DOI](https://doi.org/10.23919/ICCAS59377.2023.10316820), [IEEE Xplore record](https://ieeexplore.ieee.org/document/10316820)).
 
 ---
+<p class="news-date">October 10, 2023</p>
+
+## Aerial Computing with UAV Data Bridges
+
+This *ICT Express* article studies aerial computing as a way to extend mobile cloud computing with UAVs acting as data bridges. The contribution treats unmanned aerial vehicles as dependability-relevant infrastructure elements, not only as mobile carriers or isolated sensing platforms.
+
+<figure>
+  <img src="/images/news/240401/aerial-computing-uav-data-bridges-cover.webp" alt="Scientific illustration of UAV data bridges for aerial computing and mobile cloud dependability" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: UAVs relaying data between mobile users, edge stations, and cloud services through dependability-aware state transitions.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Models UAV-assisted mobile cloud computing as an aerial data-bridge architecture.
+- Uses Markov-chain-based dependability quantification to evaluate how UAV bridges affect service continuity.
+- Connects mobile cloud performance with unmanned aerial systems and infrastructure reliability.
+
+### Why this matters
+
+- UAVs can expand connectivity, but they also introduce mobility, battery, and failure dynamics that must be modeled.
+- Dependability quantification helps determine when aerial relays improve the system and when they add operational risk.
+- This post adds the April 2024 aerial-computing publication into the News sequence.
+
+**Publication record:** Published online on October 10, 2023 and in the April 2024 issue of *ICT Express*, Volume 10, Issue 2, pages 406-411 ([DOI](https://doi.org/10.1016/j.icte.2023.10.002), [ScienceDirect article](https://www.sciencedirect.com/science/article/pii/S2405959523001385)).
+
+---
 <p class="news-date">July 9, 2023</p>
 
 ## eVTOL Tilt Angle Planning with Trim Analysis
@@ -1473,32 +1499,6 @@ This Aerospace Europe Conference paper focuses on tilt angle control planning fo
 **Publication record:** Presented on July 9, 2023 at *Aerospace Europe Conference 2023: Joint 10th EUCASS - 9th CEAS Conference* in Lausanne, Switzerland ([DOI](https://doi.org/10.13009/EUCASS2023-525), [EUCASS record](https://doi.org/10.13009/EUCASS2023-525)).
 
 ---
-<p class="news-date">July 1, 2023</p>
-
-## Adaptive Data Fusion for Non-Uniform Aerodynamic Data
-
-This *Chinese Journal of Aeronautics* article proposes an adaptive data fusion framework for modeling non-uniform aerodynamic data. The paper responds to a realistic modeling problem: aerodynamic datasets are often uneven, with dense evidence in some regions and sparse observations in others.
-
-<figure>
-  <img src="/images/news/230701/nonuniform-aerodynamic-data-fusion-cover.webp" alt="Scientific illustration of adaptive data fusion for non-uniform aerodynamic data modeling" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: non-uniform aerodynamic point clouds, adaptive fusion pathways, wing response surfaces, and uncertainty-aware data modeling.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Builds an adaptive data fusion framework for non-uniform aerodynamic datasets.
-- Supports aerodynamic modeling when measurements or simulations are unevenly distributed.
-- Strengthens the News page's aerospace modeling storyline between kriging and control-planning work.
-
-### Why this matters
-
-- Non-uniform data can bias models if sparse and dense regions are treated the same way.
-- Adaptive fusion helps preserve useful detail while smoothing across gaps.
-- A publication-specific cover makes the data-fusion problem visually clear.
-
-**Publication record:** Published in 2023 in *Chinese Journal of Aeronautics* ([DOI](https://doi.org/10.1016/j.cja.2023.05.012), [ScienceDirect record](https://www.sciencedirect.com/science/article/pii/S1000936123001576)).
-
----
 <p class="news-date">June 6, 2023</p>
 
 ## Boxed-Wing eVTOL Transition Control Optimization
@@ -1523,6 +1523,32 @@ This ICUAS 2023 paper studies transition control planning and optimization for a
 - The new cover communicates the boxed-wing architecture and transition envelope at a glance.
 
 **Publication record:** Presented on June 6, 2023 at the *2023 IEEE International Conference on Unmanned Aircraft Systems (ICUAS)*, pages 1128-1135 ([DOI](https://doi.org/10.1109/ICUAS57906.2023.10156619), [IEEE Xplore record](https://ieeexplore.ieee.org/document/10156619)).
+
+---
+<p class="news-date">May 12, 2023</p>
+
+## Adaptive Data Fusion for Non-Uniform Aerodynamic Data
+
+This *Chinese Journal of Aeronautics* article proposes an adaptive data fusion framework for modeling non-uniform aerodynamic data. The paper responds to a realistic modeling problem: aerodynamic datasets are often uneven, with dense evidence in some regions and sparse observations in others.
+
+<figure>
+  <img src="/images/news/230701/nonuniform-aerodynamic-data-fusion-cover.webp" alt="Scientific illustration of adaptive data fusion for non-uniform aerodynamic data modeling" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: non-uniform aerodynamic point clouds, adaptive fusion pathways, wing response surfaces, and uncertainty-aware data modeling.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Builds an adaptive data fusion framework for non-uniform aerodynamic datasets.
+- Supports aerodynamic modeling when measurements or simulations are unevenly distributed.
+- Strengthens the News page's aerospace modeling storyline between kriging and control-planning work.
+
+### Why this matters
+
+- Non-uniform data can bias models if sparse and dense regions are treated the same way.
+- Adaptive fusion helps preserve useful detail while smoothing across gaps.
+- A publication-specific cover makes the data-fusion problem visually clear.
+
+**Publication record:** Published online on May 12, 2023 in *Chinese Journal of Aeronautics*, Volume 36, Issue 7, pages 316-336 ([DOI](https://doi.org/10.1016/j.cja.2023.05.012), [ScienceDirect record](https://www.sciencedirect.com/science/article/pii/S1000936123001576)).
 
 ---
 <p class="news-date">May 6, 2023</p>
@@ -1733,32 +1759,6 @@ This *Drones* article studies software aging effects on Kubernetes in container 
 **Publication record:** Published online on January 3, 2023 in *Drones*, Volume 7, Issue 1, Article 35 ([DOI](https://doi.org/10.3390/drones7010035), [MDPI article](https://www.mdpi.com/2504-446X/7/1/35)).
 
 ---
-<p class="news-date">January 1, 2023</p>
-
-## Kubernetes Cloud-Fog Dependability and Power Quantification
-
-This *IEEE Access* article quantifies dependability and power consumption for Kubernetes-based cloud-fog continuum systems using a model-driven approach. The paper studies how containerized services behave across cloud, fog, and edge-like infrastructure while making both availability and energy visible in the analysis.
-
-<figure>
-  <img src="/images/news/230101/kubernetes-cloud-fog-dependability-cover.webp" alt="Scientific illustration of model-driven dependability and power consumption quantification in Kubernetes cloud-fog continuum systems" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: cloud-fog-edge service continuum, containerized workloads, dependability paths, and energy-aware system surfaces.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Quantifies dependability and power consumption for Kubernetes-based cloud-fog continuum infrastructure.
-- Uses model-driven analysis to evaluate service behavior across distributed compute layers.
-- Completes the 2023 dedicated News batch with a cloud-infrastructure systems article.
-
-### Why this matters
-
-- Cloud-fog systems must balance availability with energy consumption.
-- Kubernetes makes deployment flexible, but it also creates new modeling challenges across distributed layers.
-- The cover turns this infrastructure trade-off into a clear scientific visual.
-
-**Publication record:** Published in 2023 in *IEEE Access*, Volume 11, pages 140826-140852 ([DOI](https://doi.org/10.1109/ACCESS.2023.3340195), [IEEE Xplore record](https://ieeexplore.ieee.org/document/10373755)).
-
----
 
 <p class="news-date">November 27, 2022</p>
 
@@ -1784,58 +1784,6 @@ This ICCAS 2022 paper presents **es-DNLC**, a deep neural network control approa
 - The cover highlights the control-stability concept instead of showing a generic UAV.
 
 **Publication record:** Presented on November 27, 2022 at *ICCAS 2022 - 22nd International Conference on Control, Automation and Systems*, pages 81-86 ([DOI](https://doi.org/10.23919/ICCAS55662.2022.10003776), [IEEE Xplore record](https://ieeexplore.ieee.org/document/10003776)).
-
----
-<p class="news-date">November 16, 2022</p>
-
-## Cloud-in-the-Loop Digital Twin Simulation for KADA-UAM
-
-This Korean Society for Aeronautical & Space Sciences conference paper introduces a cloud-based digital twin HW/SW framework for multi-mode AI control simulation of eVTOL KADA-UAM personal aerial vehicles. The focus is a **cloud-in-the-loop** simulation architecture that connects vehicle dynamics, AI control, and distributed compute infrastructure.
-
-<figure>
-  <img src="/images/news/221116/cloud-in-loop-kada-uam-cover.webp" alt="Scientific illustration of cloud-in-the-loop digital twin simulation for eVTOL KADA-UAM personal aerial vehicles" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: eVTOL vehicle and digital twin, cloud-based HW/SW loop, AI control paths, and simulation infrastructure.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Proposes a cloud-based digital twin framework for eVTOL AI control simulation.
-- Connects hardware/software simulation with multi-mode control experiments.
-- Adds a 2022 foundation for later UAM digital-twin and cloud infrastructure work.
-
-### Why this matters
-
-- UAM control research needs simulation environments that can scale beyond local desktop experiments.
-- Cloud-in-the-loop design makes compute, control, and vehicle digitalization part of one system.
-- The new cover makes the HW/SW digital-twin architecture visible at a glance.
-
-**Publication record:** Presented on November 16, 2022 in *The Korean Society for Aeronautical & Space Sciences Conference*, pages 138-139 ([DBpia record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11076743)).
-
----
-<p class="news-date">November 16, 2022</p>
-
-## Neural Lyapunov Control for Hovering eVTOL Attitude
-
-This conference paper studies attitude stabilization of an eVTOL vehicle in hovering mode using neural-network-based control with Lyapunov theorem. It is part of the same 2022 aerospace-control thread as es-DNLC, focusing specifically on hover-mode attitude behavior.
-
-<figure>
-  <img src="/images/news/221116/evtol-lyapunov-attitude-cover.webp" alt="Scientific illustration of neural network based Lyapunov attitude stabilization for hovering eVTOL" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: hovering eVTOL, neural control paths, Lyapunov stability surface, and attitude convergence geometry.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Applies neural-network-based control to eVTOL attitude stabilization in hovering mode.
-- Uses Lyapunov reasoning to frame control stability.
-- Adds a conference milestone for early eVTOL control experimentation.
-
-### Why this matters
-
-- Hovering is a demanding regime where attitude errors can quickly affect vehicle safety.
-- Neural controllers must be interpreted through stability-aware methods before they can be trusted.
-- The cover keeps the focus on hover stabilization and Lyapunov structure.
-
-**Publication record:** Presented on November 16, 2022 in *The Korean Society for Aeronautical & Space Sciences Conference*, pages 322-323 ([DBpia record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11076828)).
 
 ---
 <p class="news-date">November 5, 2022</p>
@@ -1864,6 +1812,32 @@ This *Energies* article proposes an energy-efficient offloading approach based o
 **Publication record:** Published online on November 5, 2022 in *Energies*, Volume 15, Article 8273 ([DOI](https://doi.org/10.3390/en15218273), [MDPI article](https://www.mdpi.com/1996-1073/15/21/8273)).
 
 ---
+<p class="news-date">October 20, 2022</p>
+
+## Hierarchical Survivability Models for Industrial IoT
+
+This IEEE Cloud Summit paper models survivability and resiliency in an Internet of Industrial Things system using hierarchical models. The study brings dependability modeling into industrial cyber-physical infrastructure, where failures can affect sensing, production, gateways, and edge services at the same time.
+
+<figure>
+  <img src="/images/news/221001/ioit-survivability-cover.webp" alt="Scientific illustration of hierarchical survivability and resiliency modeling for Industrial IoT systems" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: industrial IoT sensors, factory edge infrastructure, hierarchical dependability layers, and recovery paths.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Uses hierarchical models to evaluate survivability and resiliency in Industrial IoT.
+- Connects industrial devices, gateways, and edge/cloud resources in one dependability view.
+- Adds a dedicated 2022 Industrial IoT systems entry to the News page.
+
+### Why this matters
+
+- Industrial IoT failures can cascade across sensors, networks, and compute layers.
+- Hierarchical models help study complex systems without flattening important dependencies.
+- The illustration makes survivability and resiliency visible as structured recovery behavior.
+
+**Publication record:** Presented on October 20, 2022 at *2022 IEEE Cloud Summit*, pages 118-123 ([DOI](https://doi.org/10.1109/CloudSummit54781.2022.00024), [IEEE Xplore record](https://ieeexplore.ieee.org/document/9973109)).
+
+---
 <p class="news-date">October 10, 2022</p>
 
 ## Fusion-Multiactor-Attention-Critic for Multi-UAV Control
@@ -1888,32 +1862,6 @@ This *Energies* article presents a multiagent reinforcement learning method base
 - The cover conveys cooperative navigation and policy learning in one visual system.
 
 **Publication record:** Published online on October 10, 2022 in *Energies*, Volume 15, Issue 19, Article 7426 ([DOI](https://doi.org/10.3390/en15197426), [MDPI article](https://www.mdpi.com/1996-1073/15/19/7426)).
-
----
-<p class="news-date">October 1, 2022</p>
-
-## Hierarchical Survivability Models for Industrial IoT
-
-This IEEE Cloud Summit paper models survivability and resiliency in an Internet of Industrial Things system using hierarchical models. The study brings dependability modeling into industrial cyber-physical infrastructure, where failures can affect sensing, production, gateways, and edge services at the same time.
-
-<figure>
-  <img src="/images/news/221001/ioit-survivability-cover.webp" alt="Scientific illustration of hierarchical survivability and resiliency modeling for Industrial IoT systems" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: industrial IoT sensors, factory edge infrastructure, hierarchical dependability layers, and recovery paths.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Uses hierarchical models to evaluate survivability and resiliency in Industrial IoT.
-- Connects industrial devices, gateways, and edge/cloud resources in one dependability view.
-- Adds a dedicated 2022 Industrial IoT systems entry to the News page.
-
-### Why this matters
-
-- Industrial IoT failures can cascade across sensors, networks, and compute layers.
-- Hierarchical models help study complex systems without flattening important dependencies.
-- The illustration makes survivability and resiliency visible as structured recovery behavior.
-
-**Publication record:** Presented on October 1, 2022 at *2022 IEEE Cloud Summit*, pages 118-123 ([DOI](https://doi.org/10.1109/CloudSummit54781.2022.00024), [IEEE Xplore record](https://ieeexplore.ieee.org/document/9973109)).
 
 ---
 <p class="news-date">September 30, 2022</p>
@@ -2017,7 +1965,7 @@ This *International Journal of Aeronautical and Space Sciences* article presents
 - Deep learning can shorten iteration cycles when trained and tuned carefully.
 - The cover makes the target-to-geometry transformation visually explicit.
 
-**Publication record:** Published online on September 5, 2022 in *International Journal of Aeronautical and Space Sciences* ([DOI](https://doi.org/10.1007/s42405-022-00507-x), [Springer article](https://link.springer.com/article/10.1007/s42405-022-00507-x)).
+**Publication record:** Published online on September 5, 2022 in *International Journal of Aeronautical and Space Sciences*, Volume 24, Issue 1, pages 33-46 ([DOI](https://doi.org/10.1007/s42405-022-00507-x), [Springer article](https://link.springer.com/article/10.1007/s42405-022-00507-x)).
 
 ---
 <p class="news-date">August 12, 2022</p>
@@ -2124,6 +2072,32 @@ This AIAA AVIATION 2022 paper studies model-driven mission dependability design 
 **Publication record:** Presented on June 20, 2022 at *AIAA AVIATION 2022 Forum*, AIAA 2022-4091 ([DOI](https://doi.org/10.2514/6.2022-4091), [AIAA record](https://arc.aiaa.org/doi/10.2514/6.2022-4091)).
 
 ---
+<p class="news-date">April 27, 2022</p>
+
+## Mobile Games at the Edge for Capacity Planning
+
+This CLOSER 2022 paper evaluates mobile games at the edge to guide resource capacity planning. It studies how edge resources can support latency-sensitive gaming workloads, using performance evaluation to inform how much capacity should be provisioned.
+
+<figure>
+  <img src="/images/news/220101/mobile-games-edge-capacity-cover.webp" alt="Scientific illustration of mobile games at the edge for resource capacity planning and performance evaluation" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: mobile gaming devices, edge servers, low-latency paths, workload demand surface, and resource capacity planning blocks.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Evaluates edge computing support for mobile gaming workloads.
+- Uses performance analysis to guide resource capacity planning.
+- Adds an application-facing edge computing entry to the News page.
+
+### Why this matters
+
+- Mobile games can be highly sensitive to latency and resource contention.
+- Edge capacity planning helps avoid overprovisioning while preserving user experience.
+- The cover connects gaming workload demand with edge resource decisions.
+
+**Publication record:** Presented on April 27, 2022 at the *12th International Conference on Cloud Computing and Services Science (CLOSER)*, pages 238-245 ([DOI](https://doi.org/10.5220/0011071200003200)).
+
+---
 <p class="news-date">April 20, 2022</p>
 
 ## Fog-Aided Availability Evaluation for Smart Buildings
@@ -2147,33 +2121,85 @@ This *Electronics Letters* article supports availability evaluation of a smart b
 - Fog computing can reduce latency and support local availability.
 - The cover makes the building-fog-monitoring relationship visually concrete.
 
-**Publication record:** Published online on April 20, 2022 in *Electronics Letters* ([DOI](https://doi.org/10.1049/ell2.12502), [IET article](https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/ell2.12502)).
+**Publication record:** Published online on April 20, 2022 in *Electronics Letters*, Volume 58, Issue 12, pages 471-473 ([DOI](https://doi.org/10.1049/ell2.12502), [IET article](https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/ell2.12502)).
 
 ---
-<p class="news-date">March 1, 2022</p>
+<p class="news-date">April 15, 2022</p>
 
-## Switch-Over Moving Target Defense in SDN
+## Steering Behavior for Multiple RUAV Obstacle Avoidance
 
-This *Journal of Network and Computer Applications* article evaluates the performability of switch-over Moving Target Defense mechanisms in Software Defined Networking using stochastic reward nets. The work studies security adaptation and service quality together, which is important because defense actions can change network performance.
+This *Intelligent Automation & Soft Computing* article studies steering behavior based obstacle avoidance control for multiple rotary UAVs. The work focuses on coordinated collision avoidance, where several aerial vehicles must move safely through obstacle-rich environments while maintaining controllable trajectories.
 
 <figure>
-  <img src="/images/news/220301/sdn-moving-target-defense-cover.webp" alt="Scientific illustration of switch-over moving target defense in software defined networking using stochastic reward nets" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: SDN controller, switching network paths, moving-target defense rerouting, stochastic reward-net states, and performability trade-offs.</figcaption>
+  <img src="/images/news/220101/ruav-obstacle-avoidance-cover.webp" alt="Scientific illustration of steering behavior based obstacle avoidance control for multiple rotary UAVs" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: multiple rotary UAVs, obstacle fields, steering vector paths, safe separation envelopes, and coordinated avoidance behavior.</figcaption>
 </figure>
 
 ### What the paper contributes
 
-- Evaluates switch-over Moving Target Defense mechanisms in SDN.
-- Uses stochastic reward nets to study performability, not only isolated security behavior.
-- Adds a network defense and dependability publication to the News page.
+- Applies steering behavior to multiple RUAV obstacle avoidance control.
+- Represents collision avoidance as coordinated path behavior across several aerial vehicles.
+- Completes the 2022 dedicated News batch with an autonomy and control article.
 
 ### Why this matters
 
-- Security mechanisms can protect systems while also disrupting performance.
-- Performability analysis helps quantify that security-service trade-off.
-- The cover shows MTD as an adaptive network mechanism rather than a generic cybersecurity icon.
+- Multi-UAV systems need reliable obstacle avoidance before they can operate in shared environments.
+- Steering behavior offers a practical control layer for local collision avoidance.
+- The cover clearly shows obstacle geometry, avoidance paths, and multi-agent coordination.
 
-**Publication record:** Published in March 2022 in *Journal of Network and Computer Applications*, Volume 199, Article 103267 ([DOI](https://doi.org/10.1016/j.jnca.2021.103267)).
+**Publication record:** Published on April 15, 2022 in *Intelligent Automation & Soft Computing*, Volume 34, Issue 1, pages 575-591 ([DOI](https://doi.org/10.32604/iasc.2022.024577), [Tech Science record](https://www.techscience.com/iasc/v34n1/47301)).
+
+---
+<p class="news-date">April 2022</p>
+
+## Cloud-in-the-Loop Digital Twin Simulation for KADA-UAM
+
+This Korean Society for Aeronautical & Space Sciences conference paper introduces a cloud-based digital twin HW/SW framework for multi-mode AI control simulation of eVTOL KADA-UAM personal aerial vehicles. The focus is a **cloud-in-the-loop** simulation architecture that connects vehicle dynamics, AI control, and distributed compute infrastructure.
+
+<figure>
+  <img src="/images/news/221116/cloud-in-loop-kada-uam-cover.webp" alt="Scientific illustration of cloud-in-the-loop digital twin simulation for eVTOL KADA-UAM personal aerial vehicles" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: eVTOL vehicle and digital twin, cloud-based HW/SW loop, AI control paths, and simulation infrastructure.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Proposes a cloud-based digital twin framework for eVTOL AI control simulation.
+- Connects hardware/software simulation with multi-mode control experiments.
+- Adds a 2022 foundation for later UAM digital-twin and cloud infrastructure work.
+
+### Why this matters
+
+- UAM control research needs simulation environments that can scale beyond local desktop experiments.
+- Cloud-in-the-loop design makes compute, control, and vehicle digitalization part of one system.
+- The new cover makes the HW/SW digital-twin architecture visible at a glance.
+
+**Publication record:** Published in April 2022 in the *Proceedings of the Korean Society for Aeronautical & Space Sciences Spring Conference 2022*, pages 138-139 ([DBpia record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11076743)).
+
+---
+<p class="news-date">April 2022</p>
+
+## Neural Lyapunov Control for Hovering eVTOL Attitude
+
+This conference paper studies attitude stabilization of an eVTOL vehicle in hovering mode using neural-network-based control with Lyapunov theorem. It is part of the same 2022 aerospace-control thread as es-DNLC, focusing specifically on hover-mode attitude behavior.
+
+<figure>
+  <img src="/images/news/221116/evtol-lyapunov-attitude-cover.webp" alt="Scientific illustration of neural network based Lyapunov attitude stabilization for hovering eVTOL" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: hovering eVTOL, neural control paths, Lyapunov stability surface, and attitude convergence geometry.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Applies neural-network-based control to eVTOL attitude stabilization in hovering mode.
+- Uses Lyapunov reasoning to frame control stability.
+- Adds a conference milestone for early eVTOL control experimentation.
+
+### Why this matters
+
+- Hovering is a demanding regime where attitude errors can quickly affect vehicle safety.
+- Neural controllers must be interpreted through stability-aware methods before they can be trusted.
+- The cover keeps the focus on hover stabilization and Lyapunov structure.
+
+**Publication record:** Published in April 2022 in the *Proceedings of the Korean Society for Aeronautical & Space Sciences Spring Conference 2022*, pages 322-323 ([DBpia record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11076828)).
 
 ---
 <p class="news-date">February 18, 2022</p>
@@ -2228,83 +2254,30 @@ This *Sensors* article studies the performance-cost trade-off in auto-scaling me
 **Publication record:** Published online on February 5, 2022 in *Sensors*, Volume 22, Issue 3, Article 1221 ([DOI](https://doi.org/10.3390/s22031221), [MDPI article](https://www.mdpi.com/1424-8220/22/3/1221)).
 
 ---
-<p class="news-date">January 1, 2022</p>
+<p class="news-date">November 13, 2021</p>
 
-## Mobile Games at the Edge for Capacity Planning
+## Switch-Over Moving Target Defense in SDN
 
-This CLOSER 2022 paper evaluates mobile games at the edge to guide resource capacity planning. It studies how edge resources can support latency-sensitive gaming workloads, using performance evaluation to inform how much capacity should be provisioned.
+This *Journal of Network and Computer Applications* article evaluates the performability of switch-over Moving Target Defense mechanisms in Software Defined Networking using stochastic reward nets. The work studies security adaptation and service quality together, which is important because defense actions can change network performance.
 
 <figure>
-  <img src="/images/news/220101/mobile-games-edge-capacity-cover.webp" alt="Scientific illustration of mobile games at the edge for resource capacity planning and performance evaluation" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: mobile gaming devices, edge servers, low-latency paths, workload demand surface, and resource capacity planning blocks.</figcaption>
+  <img src="/images/news/220301/sdn-moving-target-defense-cover.webp" alt="Scientific illustration of switch-over moving target defense in software defined networking using stochastic reward nets" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: SDN controller, switching network paths, moving-target defense rerouting, stochastic reward-net states, and performability trade-offs.</figcaption>
 </figure>
 
 ### What the paper contributes
 
-- Evaluates edge computing support for mobile gaming workloads.
-- Uses performance analysis to guide resource capacity planning.
-- Adds an application-facing edge computing entry to the News page.
+- Evaluates switch-over Moving Target Defense mechanisms in SDN.
+- Uses stochastic reward nets to study performability, not only isolated security behavior.
+- Adds a network defense and dependability publication to the News page.
 
 ### Why this matters
 
-- Mobile games can be highly sensitive to latency and resource contention.
-- Edge capacity planning helps avoid overprovisioning while preserving user experience.
-- The cover connects gaming workload demand with edge resource decisions.
+- Security mechanisms can protect systems while also disrupting performance.
+- Performability analysis helps quantify that security-service trade-off.
+- The cover shows MTD as an adaptive network mechanism rather than a generic cybersecurity icon.
 
-**Publication record:** Presented in 2022 at the *12th International Conference on Cloud Computing and Services Science (CLOSER)*, pages 238-245 ([DOI](https://doi.org/10.5220/0011071200003200)).
-
----
-<p class="news-date">January 1, 2022</p>
-
-## Steering Behavior for Multiple RUAV Obstacle Avoidance
-
-This *Intelligent Automation & Soft Computing* article studies steering behavior based obstacle avoidance control for multiple rotary UAVs. The work focuses on coordinated collision avoidance, where several aerial vehicles must move safely through obstacle-rich environments while maintaining controllable trajectories.
-
-<figure>
-  <img src="/images/news/220101/ruav-obstacle-avoidance-cover.webp" alt="Scientific illustration of steering behavior based obstacle avoidance control for multiple rotary UAVs" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: multiple rotary UAVs, obstacle fields, steering vector paths, safe separation envelopes, and coordinated avoidance behavior.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Applies steering behavior to multiple RUAV obstacle avoidance control.
-- Represents collision avoidance as coordinated path behavior across several aerial vehicles.
-- Completes the 2022 dedicated News batch with an autonomy and control article.
-
-### Why this matters
-
-- Multi-UAV systems need reliable obstacle avoidance before they can operate in shared environments.
-- Steering behavior offers a practical control layer for local collision avoidance.
-- The cover clearly shows obstacle geometry, avoidance paths, and multi-agent coordination.
-
-**Publication record:** Published in 2022 in *Intelligent Automation & Soft Computing*, Volume 34, Issue 1, pages 575-591 ([DOI](https://doi.org/10.32604/iasc.2022.024577), [Tech Science record](https://www.techscience.com/iasc/v34n1/47301)).
-
----
-
-<p class="news-date">November 1, 2021</p>
-
-## IoMT Dependability and Security on the Cloud-Fog-Edge Continuum
-
-This *IEEE Internet of Things Journal* article quantifies dependability and security for an Internet of Medical Things infrastructure built on a cloud-fog-edge continuum. The work treats healthcare monitoring as a layered system, where sensors, edge devices, fog resources, cloud services, and security controls all affect end-to-end trustworthiness.
-
-<figure>
-  <img src="/images/news/211101/iomt-cloud-fog-edge-security-cover.webp" alt="Scientific illustration of IoMT dependability and security quantification across cloud fog edge continuum" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: medical IoT devices, cloud-fog-edge hierarchy, security paths, and dependability model layers for healthcare monitoring.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Quantifies dependability and security for an IoMT healthcare monitoring infrastructure.
-- Uses hierarchical modeling to connect device, edge, fog, and cloud behavior.
-- Adds a high-impact IoMT systems article to the News chronology.
-
-### Why this matters
-
-- Healthcare monitoring depends on both service availability and security assurance.
-- Cloud-fog-edge design introduces many layers, so modeling helps reveal where resilience is gained or lost.
-- The cover turns the continuum architecture into a clear scientific systems visual.
-
-**Publication record:** Published in 2021 in *IEEE Internet of Things Journal* ([DOI](https://doi.org/10.1109/JIOT.2021.3081420), [IEEE Xplore record](https://ieeexplore.ieee.org/document/9434376)).
+**Publication record:** Published online on November 13, 2021 in *Journal of Network and Computer Applications*, Volume 199, Article 103267 ([DOI](https://doi.org/10.1016/j.jnca.2021.103267)).
 
 ---
 <p class="news-date">October 27, 2021</p>
@@ -2486,7 +2459,34 @@ This Korean Society for Aeronautical & Space Sciences conference paper looks tow
 - Blockchain-inspired coordination can support integrity while AI engines support adaptation.
 - The cover avoids cryptocurrency symbolism and focuses on dependable twin infrastructure.
 
-**Publication record:** Presented on June 2, 2021 in *The Korean Society for Aeronautical & Space Sciences Conference*, pages 408-409 ([DBpia record](http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10613629)).
+**Publication record:** Presented on June 2, 2021 in the *Proceedings of the Korean Society for Aeronautical & Space Sciences Spring Conference 2021*, pages 408-409 ([DBpia record](http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10613629)).
+
+---
+
+<p class="news-date">May 18, 2021</p>
+
+## IoMT Dependability and Security on the Cloud-Fog-Edge Continuum
+
+This *IEEE Internet of Things Journal* article quantifies dependability and security for an Internet of Medical Things infrastructure built on a cloud-fog-edge continuum. The work treats healthcare monitoring as a layered system, where sensors, edge devices, fog resources, cloud services, and security controls all affect end-to-end trustworthiness.
+
+<figure>
+  <img src="/images/news/211101/iomt-cloud-fog-edge-security-cover.webp" alt="Scientific illustration of IoMT dependability and security quantification across cloud fog edge continuum" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: medical IoT devices, cloud-fog-edge hierarchy, security paths, and dependability model layers for healthcare monitoring.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Quantifies dependability and security for an IoMT healthcare monitoring infrastructure.
+- Uses hierarchical modeling to connect device, edge, fog, and cloud behavior.
+- Adds a high-impact IoMT systems article to the News chronology.
+
+### Why this matters
+
+- Healthcare monitoring depends on both service availability and security assurance.
+- Cloud-fog-edge design introduces many layers, so modeling helps reveal where resilience is gained or lost.
+- The cover turns the continuum architecture into a clear scientific systems visual.
+
+**Publication record:** Published online on May 18, 2021 in *IEEE Internet of Things Journal*, Volume 8, Issue 21, pages 15704-15748 ([DOI](https://doi.org/10.1109/JIOT.2021.3081420), [IEEE Xplore record](https://ieeexplore.ieee.org/document/9434376)).
 
 ---
 <p class="news-date">April 29, 2021</p>
@@ -2567,7 +2567,7 @@ This *Electronics* article evaluates the dependability of a surveillance system 
 **Publication record:** Published online on April 7, 2021 in *Electronics*, Volume 10, Issue 8, Article 876 ([DOI](https://doi.org/10.3390/electronics10080876), [MDPI article](https://www.mdpi.com/2079-9292/10/8/876)).
 
 ---
-<p class="news-date">January 1, 2021</p>
+<p class="news-date">April 7, 2021</p>
 
 ## Internet of Healthcare Things Performance with M/M/c/K Models
 
@@ -2590,7 +2590,7 @@ This *IEEE Access* article evaluates an Internet of Healthcare Things architectu
 - Queuing models help expose bottlenecks and capacity limits before deployment.
 - The cover presents healthcare monitoring as a measurable service system.
 
-**Publication record:** Published in 2021 in *IEEE Access*, Volume 9, pages 55271-55283 ([DOI](https://doi.org/10.1109/ACCESS.2021.3071508), [IEEE Xplore record](https://ieeexplore.ieee.org/document/9398691)).
+**Publication record:** Published online on April 7, 2021 in *IEEE Access*, Volume 9, pages 55271-55283 ([DOI](https://doi.org/10.1109/ACCESS.2021.3071508), [IEEE Xplore record](https://ieeexplore.ieee.org/document/9398691)).
 
 ---
 <p class="news-date">November 18, 2020</p>
@@ -2616,7 +2616,7 @@ This Korean Society for Aeronautical & Space Sciences conference paper is an ear
 - Digital twins become more useful when their dependability is considered as part of the architecture.
 - The cover emphasizes service survivability across both aircraft and city infrastructure.
 
-**Publication record:** Presented on November 18, 2020 in *The Korean Society for Aeronautical & Space Sciences Conference*, pages 689-690 ([DBpia record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10526249)).
+**Publication record:** Presented on November 18, 2020 in the *Proceedings of the Korean Society for Aeronautical & Space Sciences Fall Conference 2020*, pages 689-690 ([DBpia record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10526249)).
 
 ---
 <p class="news-date">January 14, 2020</p>
@@ -2645,7 +2645,7 @@ This *Electronics* article proposes a hierarchical framework for quantifying bot
 **Publication record:** Published online on January 14, 2020 in *Electronics*, Volume 9, Issue 1, Article 155 ([DOI](https://doi.org/10.3390/electronics9010155), [MDPI article](https://www.mdpi.com/2079-9292/9/1/155)).
 
 ---
-<p class="news-date">January 1, 2019</p>
+<p class="news-date">January 7, 2019</p>
 
 ## Cloud Data Center Reliability with Hierarchical Models
 
@@ -2668,7 +2668,7 @@ This *IEEE Access* article evaluates reliability and availability for cloud data
 - Hierarchical models keep large infrastructure evaluations tractable without hiding important dependencies.
 - The cover represents data centers as layered reliability systems rather than isolated server racks.
 
-**Publication record:** Published in 2019 in *IEEE Access* ([DOI](https://doi.org/10.1109/ACCESS.2019.2891282), [IEEE Xplore record](https://ieeexplore.ieee.org/document/8590819)).
+**Publication record:** Published online on January 7, 2019 in *IEEE Access*, Volume 7, pages 9273-9313 ([DOI](https://doi.org/10.1109/ACCESS.2019.2891282), [IEEE Xplore record](https://ieeexplore.ieee.org/document/8590819)).
 
 ---
 <p class="news-date">November 3, 2018</p>
@@ -2694,7 +2694,7 @@ This *Journal of Supercomputing* article studies reliability, availability, and 
 - Cost-aware dependability analysis helps avoid designs that are resilient but operationally inefficient.
 - The cover visualizes SDN as both a network topology and a stochastic evaluation model.
 
-**Publication record:** Published online on November 3, 2018 in *The Journal of Supercomputing* ([DOI](https://doi.org/10.1007/s11227-018-2677-y), [Springer article](https://link.springer.com/article/10.1007/s11227-018-2677-y)).
+**Publication record:** Published online on November 3, 2018 in *The Journal of Supercomputing*, Volume 75, Issue 8, pages 4657-4683 ([DOI](https://doi.org/10.1007/s11227-018-2677-y), [Springer article](https://link.springer.com/article/10.1007/s11227-018-2677-y)).
 
 ---
 <p class="news-date">June 6, 2018</p>
@@ -2824,7 +2824,7 @@ This *Journal of Supercomputing* article provides a comprehensive evaluation of 
 - Virtualized systems require system-level modeling because failures can propagate through shared layers.
 - The cover presents the server platform as a quantified recovery and cost system.
 
-**Publication record:** Published online on August 28, 2017 in *The Journal of Supercomputing* ([DOI](https://doi.org/10.1007/s11227-017-2127-2), [Springer article](https://link.springer.com/article/10.1007/s11227-017-2127-2)).
+**Publication record:** Published online on August 28, 2017 in *The Journal of Supercomputing*, Volume 74, Issue 1, pages 222-276 ([DOI](https://doi.org/10.1007/s11227-017-2127-2), [Springer article](https://link.springer.com/article/10.1007/s11227-017-2127-2)).
 
 ---
 <p class="news-date">August 15, 2017</p>
@@ -2853,7 +2853,7 @@ This BIGDAS 2017 conference paper studies reliability and availability modeling 
 **Publication record:** Presented on August 15, 2017 at *The 5th International Conference on Big Data Applications and Services (BIGDAS 2017)* in Jeju Island, South Korea ([Publications page](/publications/)).
 
 ---
-<p class="news-date">December 1, 2016</p>
+<p class="news-date">December 8, 2016</p>
 
 ## Virtualized System Availability with Stochastic Reward Nets
 
@@ -2876,7 +2876,7 @@ This IEEE CIT 2016 paper models and analyzes the availability of a virtualized s
 - SRN modeling makes those dependencies explicit and measurable.
 - The cover connects abstract state transitions with a concrete virtualized infrastructure scene.
 
-**Publication record:** Presented on December 1, 2016 at the *2016 IEEE International Conference on Computer and Information Technology (CIT)* ([DOI](https://doi.org/10.1109/CIT.2016.97), [IEEE Xplore record](https://ieeexplore.ieee.org/document/7864871)).
+**Publication record:** Presented on December 8, 2016 at the *2016 IEEE International Conference on Computer and Information Technology (CIT)* ([DOI](https://doi.org/10.1109/CIT.2016.97), [IEEE Xplore record](https://ieeexplore.ieee.org/document/7864871)).
 
 ---
 <p class="news-date">November 23, 2016</p>
@@ -2905,33 +2905,7 @@ This UCAWSN/CUTE/CSA 2016 paper evaluates availability, reliability, and power c
 **Publication record:** Published on November 23, 2016 in *Advances in Computer Science and Ubiquitous Computing*, Lecture Notes in Electrical Engineering 421 ([DOI](https://doi.org/10.1007/978-981-10-3023-9_98), [Springer chapter](https://link.springer.com/chapter/10.1007/978-981-10-3023-9_98)).
 
 ---
-<p class="news-date">March 1, 2016</p>
-
-## Disaster-Tolerant Data Center Availability Modeling
-
-This *Future Generation Computer Systems* article models and analyzes data center availability for disaster tolerance. It studies how redundant architecture and recovery behavior can protect service continuity when large disruptions affect a data center environment.
-
-<figure>
-  <img src="/images/news/160301/data-center-disaster-tolerance-cover.webp" alt="Scientific illustration of availability modeling and analysis of a disaster tolerant data center" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: paired disaster-tolerant data centers, failover paths, recovery states, and availability analysis surfaces.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Models data center availability with explicit disaster-tolerance behavior.
-- Connects architecture, failure events, and recovery actions to measurable continuity.
-- Provides a major journal reference in the data-center dependability sequence.
-
-### Why this matters
-
-- Disaster tolerance requires more than component redundancy; recovery timing and dependency structure matter.
-- Quantitative modeling helps compare resilience options before a real incident tests them.
-- The cover emphasizes geographic and service-level continuity between data center sites.
-
-**Publication record:** Published in March 2016 in *Future Generation Computer Systems*, Volume 56, pages 27-50 ([DOI](https://doi.org/10.1016/j.future.2015.08.017), [ScienceDirect article](https://www.sciencedirect.com/science/article/abs/pii/S0167739X1500266X)).
-
----
-<p class="news-date">November 1, 2015</p>
+<p class="news-date">November 18, 2015</p>
 
 ## Software-Defined Network Availability Modeling
 
@@ -2954,10 +2928,10 @@ This IEEE PRDC 2015 paper models and analyzes the availability of a software-def
 - Availability modeling helps reveal where redundancy or recovery design is needed.
 - The cover frames SDN as a coupled control and forwarding reliability problem.
 
-**Publication record:** Presented on November 1, 2015 at the *2015 IEEE Pacific Rim International Symposium on Dependable Computing (PRDC)* ([DOI](https://doi.org/10.1109/PRDC.2015.27), [IEEE Xplore record](https://ieeexplore.ieee.org/document/7371838)).
+**Publication record:** Presented on November 18, 2015 at the *2015 IEEE 21st Pacific Rim International Symposium on Dependable Computing (PRDC)* in Zhangjiajie, China ([DOI](https://doi.org/10.1109/PRDC.2015.27), [IEEE Xplore record](https://ieeexplore.ieee.org/document/7371838)).
 
 ---
-<p class="news-date">January 1, 2015</p>
+<p class="news-date">October 25, 2015</p>
 
 ## Data Center Network Sensitivity for Business Continuity
 
@@ -2980,10 +2954,36 @@ This *Mathematical Problems in Engineering* article performs a comprehensive sen
 - Sensitivity analysis helps prioritize measurement, tuning, and redundancy investment.
 - The cover visualizes the data center as a parameter-sensitive continuity system.
 
-**Publication record:** Published in 2015 in *Mathematical Problems in Engineering*, Article ID 521289 ([DOI](https://doi.org/10.1155/2015/521289), [Hindawi article](https://www.hindawi.com/journals/mpe/2015/521289/)).
+**Publication record:** Published on October 25, 2015 in *Mathematical Problems in Engineering*, Article ID 521289 ([DOI](https://doi.org/10.1155/2015/521289), [Hindawi article](https://www.hindawi.com/journals/mpe/2015/521289/)).
 
 ---
-<p class="news-date">December 1, 2014</p>
+<p class="news-date">October 17, 2015</p>
+
+## Disaster-Tolerant Data Center Availability Modeling
+
+This *Future Generation Computer Systems* article models and analyzes data center availability for disaster tolerance. It studies how redundant architecture and recovery behavior can protect service continuity when large disruptions affect a data center environment.
+
+<figure>
+  <img src="/images/news/160301/data-center-disaster-tolerance-cover.webp" alt="Scientific illustration of availability modeling and analysis of a disaster tolerant data center" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: paired disaster-tolerant data centers, failover paths, recovery states, and availability analysis surfaces.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Models data center availability with explicit disaster-tolerance behavior.
+- Connects architecture, failure events, and recovery actions to measurable continuity.
+- Provides a major journal reference in the data-center dependability sequence.
+
+### Why this matters
+
+- Disaster tolerance requires more than component redundancy; recovery timing and dependency structure matter.
+- Quantitative modeling helps compare resilience options before a real incident tests them.
+- The cover emphasizes geographic and service-level continuity between data center sites.
+
+**Publication record:** Published online on October 17, 2015 in *Future Generation Computer Systems*, Volume 56, pages 27-50 ([DOI](https://doi.org/10.1016/j.future.2015.08.017), [ScienceDirect article](https://www.sciencedirect.com/science/article/abs/pii/S0167739X1500266X)).
+
+---
+<p class="news-date">December 18, 2014</p>
 
 ## High-Availability Security Architecture for DDoS Resilience
 
@@ -3006,7 +3006,33 @@ This ICCIC 2014 paper models and analyzes a cost-effective high-availability sec
 - Government-scale services need defensible designs that remain reachable during disruption.
 - The cover balances civic infrastructure, security filtering, and redundant service paths.
 
-**Publication record:** Presented in December 2014 at *ICCIC 2014* ([DOI](https://doi.org/10.1109/ICCIC.2014.7238293), [IEEE Xplore record](https://ieeexplore.ieee.org/document/7238293)).
+**Publication record:** Presented on December 18, 2014 at the *2014 IEEE International Conference on Computational Intelligence and Computing Research (ICCIC)* in Coimbatore, India ([DOI](https://doi.org/10.1109/ICCIC.2014.7238293), [IEEE Xplore record](https://ieeexplore.ieee.org/document/7238293)).
+
+---
+<p class="news-date">August 5, 2014</p>
+
+## Virtualized Servers Availability with Stochastic Reward Nets
+
+This *Scientific World Journal* article presents a comprehensive availability modeling and analysis of a virtualized servers system using stochastic reward nets. It formalizes how virtualized server components, failures, repairs, and service states interact over time.
+
+<figure>
+  <img src="/images/news/140101/virtualized-servers-srn-cover.webp" alt="Scientific illustration of availability modeling for a virtualized servers system using stochastic reward nets" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: virtual machine layers, physical servers, stochastic reward net states, and availability quantification.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- Develops an SRN-based availability model for a virtualized servers system.
+- Connects physical server behavior, virtual machine behavior, and recovery states.
+- Establishes a journal baseline for later virtualized infrastructure dependability studies.
+
+### Why this matters
+
+- Virtualization changes how failures affect hosted services, so simple component models are not enough.
+- SRN analysis supports quantitative comparison of recovery strategies and architectural choices.
+- The cover pairs the virtualized stack with a visible reward-net structure.
+
+**Publication record:** Published on August 5, 2014 in *The Scientific World Journal*, Article ID 165316 ([DOI](https://doi.org/10.1155/2014/165316), [Hindawi article](https://www.hindawi.com/journals/tswj/2014/165316/)).
 
 ---
 <p class="news-date">February 17, 2014</p>
@@ -3033,32 +3059,6 @@ This ICCA 2014 paper models and analyzes availability in a virtualized servers n
 - The cover uses physical racks and transparent virtual layers to match that coupled structure.
 
 **Publication record:** Presented on February 17, 2014 at *ICCA 2014* in Yangon, Myanmar ([paper PDF](https://meral.edu.mm/record/3306/files/12032.pdf)).
-
----
-<p class="news-date">January 1, 2014</p>
-
-## Virtualized Servers Availability with Stochastic Reward Nets
-
-This *Scientific World Journal* article presents a comprehensive availability modeling and analysis of a virtualized servers system using stochastic reward nets. It formalizes how virtualized server components, failures, repairs, and service states interact over time.
-
-<figure>
-  <img src="/images/news/140101/virtualized-servers-srn-cover.webp" alt="Scientific illustration of availability modeling for a virtualized servers system using stochastic reward nets" width="1200" height="675" loading="lazy" decoding="async">
-  <figcaption>Scientific illustration: virtual machine layers, physical servers, stochastic reward net states, and availability quantification.</figcaption>
-</figure>
-
-### What the paper contributes
-
-- Develops an SRN-based availability model for a virtualized servers system.
-- Connects physical server behavior, virtual machine behavior, and recovery states.
-- Establishes a journal baseline for later virtualized infrastructure dependability studies.
-
-### Why this matters
-
-- Virtualization changes how failures affect hosted services, so simple component models are not enough.
-- SRN analysis supports quantitative comparison of recovery strategies and architectural choices.
-- The cover pairs the virtualized stack with a visible reward-net structure.
-
-**Publication record:** Published in 2014 in *The Scientific World Journal*, Article ID 165316 ([DOI](https://doi.org/10.1155/2014/165316), [Hindawi article](https://www.hindawi.com/journals/tswj/2014/165316/)).
 
 ---
 <p class="news-date">December 3, 2013</p>
@@ -3113,7 +3113,7 @@ This ICCA 2013 paper discusses practical and potential applications of an unmann
 **Publication record:** Presented on February 26, 2013 at *ICCA 2013* in Yangon, Myanmar ([Publications page](/publications/)).
 
 ---
-<p class="news-date">November 1, 2012</p>
+<p class="news-date">November 26, 2012</p>
 
 ## Automatic Embedded Control for an Unmanned Airship
 
@@ -3136,10 +3136,10 @@ This ICCAIS 2012 paper presents the design and implementation of automatic embed
 - Implementation details are critical when a research platform must move from concept to field testing.
 - The cover shows the airship as a complete embedded-control system rather than a standalone vehicle.
 
-**Publication record:** Presented on November 1, 2012 at *ICCAIS 2012* in Ho Chi Minh City, Vietnam ([DOI](https://doi.org/10.1109/ICCAIS.2012.6466636), [IEEE Xplore record](https://ieeexplore.ieee.org/document/6466636)).
+**Publication record:** Presented on November 26, 2012 at *ICCAIS 2012* in Ho Chi Minh City, Vietnam ([DOI](https://doi.org/10.1109/ICCAIS.2012.6466636), [IEEE Xplore record](https://ieeexplore.ieee.org/document/6466636)).
 
 ---
-<p class="news-date">June 1, 2012</p>
+<p class="news-date">June 25, 2012</p>
 
 ## Embedded Hardware and Software Architecture for an Unmanned Airship
 
@@ -3162,7 +3162,7 @@ This ICESS 2012 paper presents the embedded hardware and software architecture o
 - Airship research benefits from a system view that joins software modules with physical hardware.
 - The cover turns the architecture into a single clean engineering scene.
 
-**Publication record:** Presented in June 2012 at *ICESS-2012* in Liverpool, UK ([DOI](https://doi.org/10.1109/HPCC.2012.260), [IEEE Xplore record](https://ieeexplore.ieee.org/document/6270407)).
+**Publication record:** Presented on June 25, 2012 at *HPCC-ICESS 2012* in Liverpool, UK ([DOI](https://doi.org/10.1109/HPCC.2012.260), [IEEE Xplore record](https://ieeexplore.ieee.org/document/6270407)).
 
 ---
 <p class="news-date">September 14, 2010</p>
