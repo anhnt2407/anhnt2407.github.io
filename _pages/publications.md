@@ -8,7 +8,7 @@ author_profile: true
 
 <div class="page-lead">
   <p>Journal articles, conference papers, book contributions and preprints organized by research domain, with accepted papers that are about to appear.</p>
-  <p class="page-metadata">Last updated: December 2, 2026</p>
+  <p class="page-metadata">Last updated: December 10, 2026</p>
 </div>
 
 ## Publication Domain Overview
@@ -25,10 +25,11 @@ author_profile: true
 
 - Lim, D., Nguyen, T. A., & Min, D. **Distributed Storage Rejuvenation: Performability Modeling and Analysis using Stochastic Reward Nets.** *Cluster Computing* (accepted; licence to publish signed 19-Nov-2026).
 - Nguyen, T. A., Fé, I., Silva, F. A., Andrade, E. C., & Maciel, P. R. M. **Dependable Flight Control Computers for Urban Air Mobility: Standby Redundancy and Software Rejuvenation.** *Journal of Reliable Intelligent Environments* (accepted Nov-2026).
+- Lim, D., Nguyen, T. A., Nguyen, T.-L., Choi, E., Lee, J.-W., & Min, D. **Performance Quantification of Fixed-Budget Distributed LLM Serving Using Stochastic Reward Nets.** *IEEE Access* (accepted; final files and CC BY 4.0 licence submitted 07-Dec-2026).
 
 *Conference papers*
 
-- Nguyen, T. A., Phung, T. B., Vu, V. V., Nguyen, T. B. N., Nguyen, T. L., Thai, D. T., Lim, D., & Min, D. **Agent-Pool Fault Tolerance for Multi-Agent LLM Services: A Two-Plane SRN/CTMC Dependability.** *The 19th National Conference on Fundamental and Applied IT Research (FAIR 2026)*, Vietnam (accepted and presented, Oct-2026; EDAS paper 1571312599).
+- Nguyen, T. A., Phung, T. B., Vu, V. V., Nguyen, T. B. N., Nguyen, T. L., Thai, D. T., Lim, D., & Min, D. **Agent-Pool Fault Tolerance for Multi-Agent LLM Services: A Two-Plane SRN/CTMC Dependability.** *The 19th National Conference on Fundamental and Applied IT Research (FAIR 2026)*, Ho Chi Minh City, Vietnam, 8--9 Oct 2026 (accepted and presented; EDAS paper 1571312599).
 - Nguyen, T. A. **Performability and QoS Quantification of Hierarchical Edge-Cloud LLM Inference Serving Using Stochastic Reward Nets.** *The 20th International Conference on Computing and Communication Technologies (RIVF 2026)*, Hanoi, Vietnam, 18--20 Dec 2026 (accepted; EDAS paper 1571319461).
 - Nguyen, T. A. **Performance, Energy, and Reliability Quantification of Two-Input AIoT Service Loops Using an Explainable Queueing-Network Digital Twin.** *The 20th International Conference on Computing and Communication Technologies (RIVF 2026)*, Hanoi, Vietnam, 18--20 Dec 2026 (accepted; EDAS paper 1571346815).
 
