@@ -6,6 +6,34 @@ permalink: /news/
 author_profile: true
 ---
 
+<p class="news-date">December 10, 2026</p>
+
+## Splitting a Fixed GPU Budget Between Replicas and Tensor Parallelism: A Stochastic Reward Net Study of LLM Serving in *IEEE Access*
+
+A new open-access article in *IEEE Access*, led by Damsub Lim at Konkuk University and written with colleagues at HUIT, Kookmin University and Konkuk University, looks at large language model (LLM) serving on a fixed GPU budget that is divided between replicas of the model and the tensor-parallel (TP) degree of each replica. It asks which engine resource limits the cluster and how far the offered load can grow before requests must be rejected. A trace-driven simulator without admission control has no steady-state response time once the offered load exceeds capacity, while queueing models provide stability conditions without attributing saturation to specific resources in a calibrated engine configuration.
+
+<figure>
+  <img src="/images/news/261210/fixed-budget-llm-serving-fig1.webp" alt="Diagram with a top band labelled Cluster Serving Resource, holding Cluster Compute Capacity, where DP Replica 1 to DP Replica N are each a TP Group of GPUs joined by a High-Speed Link, 64 GPUs in all, and KV-Cache per Replica, a grid of allocated and free KV blocks; below, three boxes, Input Stream, Replica Serving Engine (one per DP replica) with Prefill Phase, Decode Phase and an HBM KV-Cache Pool, and Output Stream, are joined by Dispatch, Batched iterations, Paged KV blocks and Completion arrows" width="1200" height="553" loading="lazy" decoding="async">
+  <figcaption>Figure 1 from Lim et al. (2026), <em>IEEE Access</em>, CC BY 4.0: the serving cluster and the life of a request, from the input stream through the prefill and decode iterations of one replica to the streamed output tokens.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- A **batch-aware stochastic reward net (SRN)** of fixed-budget distributed LLM serving where **batch slots** and **physically sized paged key-value (KV) blocks** with preemption are conserved resources. The **token budget** and a **finite admission limit** constrain admission, while the TP degree enters through calibrated iteration times and the high-bandwidth memory (HBM) left by model weights.
+- A **solution methodology** featuring **exact continuous-time Markov chain (CTMC) solutions** for verification, **completion-based throughput** metrics, and **confidence intervals** that explicitly include the effect of the initial marking.
+- **Validation** against a physical single-GPU vLLM deployment of Llama-3-8B, testing the **binding resource**, **KV usage**, and **preemption** in slot-limited and KV-limited regimes. The model is also compared with the VIDUR simulator at 64 GPUs for **saturation throughput** and response times across different resource-limited regimes.
+- A **characterization of the fixed-budget trade-off** for Llama-2-70B on 64 A100 GPUs across **batch caps, token budgets, KV capacities and policies, admission settings, and workloads**. The analysis separates conclusions that hold across all settings from those that depend on specific engine configurations, KV capacity, or the optimization objective.
+
+### Why this matters
+
+- **In every setting studied, the highest TP degree gives the shortest response time at low load, and the allocation with the most replicas sustains the most load while the batch cap or the token budget limits each replica.** For Llama-2-70B on 64 A100 GPUs, the no-load response time is about 1.84 s for TP8, 2.89 s for TP4 and 4.46 s for TP2. The second rule holds because more replicas multiply the limit of each replica.
+- **Where two-GPU replicas run out of KV memory first, four-GPU replicas sustain more load.** At the default vLLM settings for A100 GPUs (batch cap 256, token budget 2,048) the lead is 6% in the model, 205.2 against 193.9 requests per second, and the VIDUR simulator shows it too (8%). The paper says about 25% more KV blocks for two-GPU replicas would erase the margin, so an operator should read the exact KV capacity from the engine rather than estimate it. With ServeGen prompt lengths, KV memory binds for TP2 already at a batch cap of 64, and TP4 sustains 14% to 39% more load than TP2 for every batch cap of 64 or more; at the vLLM defaults TP2 even falls below TP8.
+- **Relaxing the binding resource helps only until the next resource binds.** For TP8 with a batch cap of 64 and a token budget of 512, the token budget blocks the head of the queue in half of the saturated time, yet a budget of 2,048 gains only 1.5% because the batch cap binds next, whereas a batch cap of 256 gains 12.5%. More KV memory raises throughput only where KV binds (up to 23% for TP2 at the defaults), and it does not lengthen queues, because the waiting capacity bounds the accepted waiting requests: twice and four times the KV capacity change the response time at 80% load by at most 0.2%.
+- **The evidence has stated limits.** Against the VIDUR simulator at 64 GPUs, which shares the model's iteration-time predictor, saturation throughput agrees within −5.9% to +3.4% in six configurations and within 1.8% at the default vLLM settings. On one shared, power-limited GPU running vLLM with Llama-3-8B, the model identifies the binding resource but overestimates capacity by 22% to 44% and underestimates response times near capacity. The study reports means only, so latency percentiles are left for future work, and validating tensor-parallel replicas on multi-GPU hardware is one of the extensions the paper names.
+
+**Publication record:** Published online on December 10, 2026 in *IEEE Access* as open access, in early access ahead of volume assignment ([DOI](https://doi.org/10.1109/ACCESS.2026.3762256), [IEEE Xplore](https://ieeexplore.ieee.org/document/11841061)).
+
+---
 <p class="news-date">November 27, 2026</p>
 
 ## Quantifying the Dependability of CXL Memory Pools with Stochastic Reward Nets in *IEEE Access*
