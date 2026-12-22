@@ -36,6 +36,9 @@
   thesis: "Joint Time-Energy Optimized Task Scheduling Based on Double DQN-UCB (QMTSF-DDQN-UCB) in Cloud Computing"
   detail: "Double Deep Q-Network with UCB exploration; multi-objective makespan and energy optimisation implemented on CloudSim 7G."
   award: "Master's thesis, AY 2025–2026"
+  cited_as: "Pham, N. K."
+  publications:
+    - "C57"
 
 - slug: "taemin-jeong"
   name: "Taemin Jeong"
@@ -96,6 +99,7 @@
     - "J53"
     - "J51"
     - "J49"
+    - "C56"
     - "C46"
     - "C41"
 
