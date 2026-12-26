@@ -6,6 +6,62 @@ permalink: /news/
 author_profile: true
 ---
 
+<p class="news-date">December 21, 2026</p>
+
+## Pooling the Agents, Not Only the LLM: A Two-Plane Dependability Study in the *FAIR 2026* Proceedings
+
+A new paper in the proceedings of the 19th National Conference on Fundamental and Applied IT Research (FAIR 2026), written with colleagues at HUIT and Konkuk University, asks what redundancy buys a multi-agent large language model (LLM) service. The service has planning, execution and verification agents around an orchestrator and a retrieval memory. A failed component can stop it, and a service that is up can still return a wrong answer. The paper models these two failure modes on separate planes, service uptime and task quality, and then combines them in one measure.
+
+<figure>
+  <img src="/images/news/261221/agent-pool-fault-tolerance-cover.webp" alt="A bright white laboratory with tall windows and three low round white pedestals in a row, each carrying a pair of identical white robots with round chest lights. All lights glow green except those of one robot on the left pedestal, which glows amber beside its green twin. Two translucent cyan clouds float above, joined by a cyan line through a small glass cube circled by a red dashed ring, and a bright cyan strip of light runs along the floor through the middle" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: each agent stage runs as a pair, so the service stays up when one replica fails, while the two LLM providers above still share a common cause of failure, marked by the red dashed ring.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- A **two-plane dependability model**. A **stochastic reward net (SRN)** with guards and marking-dependent rates, and the continuous-time Markov chain (CTMC) generated from it, describe uptime. Published failure measurements of multi-agent systems supply the per-task failure probabilities of the quality plane.
+- An **effective successful-service probability** that weights the task success of each operational state by the stationary probability of that state.
+- A **row-vector expression for the mean time to failure (MTTF)** of SRN-generated chains, compared with a transposed scalar form that agrees with it for a single operational state but overstates the MTTF of the Full FT design, which duplicates the LLM provider and the orchestrator, by a factor of 8.69.
+- An **agent-pool fault-tolerant architecture** in which each agent stage and the memory run as pairs with one required member, next to dual LLM providers and dual orchestrators. A **common-cause failure** gate represents shared cloud, network, authentication or client-library outages. The design is compared with five reference architectures.
+
+### Why this matters
+
+- **Backing up only the LLM and the orchestrator changes little.** At the nominal parameters, a second LLM provider behind a failover switch cuts expected downtime by about 523 minutes a year, yet the MTTF only moves from 40.91 to 41.37 hours. Full FT reaches 55.02 hours, because every agent stage and the memory are still single points of failure.
+- **Pooling the agents and the memory removes those single points.** The pooled design reaches an availability of 0.99989 (3.98 nines), about 56 minutes of downtime a year and an MTTF of about 10,614 hours. Agent replication, memory replication, cache behavior and exposure to shared causes all change together in this comparison, so the paper does not credit the whole gain to agent replication.
+- **Shared dependencies then set the limit.** Without common-cause outages the pooled MTTF would be about 22,312 hours. A tenfold higher common-cause rate lowers it by 82.5 percent, against about 11 percent for a tenfold higher failure rate of a single provider.
+- **The quality gain rests on two assumptions.** At the paper's representative failure level, effective service rises from 0.331 to 0.734 if replica errors are independent and the selector always finds a correct result when one exists. With identical errors, or with a random choice between the two results, it falls back to 0.333. The inputs are availability targets, public incident feeds, benchmark measurements and engineering judgment, and no deployment data confirm the predicted gains. Latency and resource cost are left for future work.
+
+**Publication record:** Published online on December 21, 2026 in the *Proceedings of the 2026 19th National Conference on Fundamental and Applied IT Research (FAIR)*, held in Ho Chi Minh City on October 8-9, 2026, pages 1-8 ([DOI](https://doi.org/10.1109/FAIR71071.2026.11826104), [IEEE Xplore](https://ieeexplore.ieee.org/document/11826104)).
+
+---
+<p class="news-date">December 21, 2026</p>
+
+## Scheduling Cloud Tasks for Time and Energy with Double DQN and UCB-Inspired Exploration in the *FAIR 2026* Proceedings
+
+A second paper in the FAIR 2026 proceedings, led by Pham Ngoc Khoa at HUIT with a co-author at Tri Viet Information Technology Service JSC, grew out of a master's thesis at HUIT. It addresses task scheduling in cloud computing: which virtual machine should run each task, so that the whole workload finishes early without wasting energy or overloading a few machines. The proposed scheduler, QMTSF-DDQN-UCB, learns this choice with a Double Deep Q-Network (Double DQN) and an exploration strategy inspired by the Upper Confidence Bound (UCB).
+
+<figure>
+  <img src="/images/news/261221/ddqn-ucb-task-scheduling-cover.webp" alt="A bright white data center with tall windows. On the left, a conveyor belt carries glowing cyan cubes of different sizes. In the center floats a translucent panel with three columns of cyan spheres joined by thin lines, and straight beams of cyan light run from it to one of five white server racks with green lights standing in a row on the right" width="1200" height="675" loading="lazy" decoding="async">
+  <figcaption>Scientific illustration: tasks of different lengths arrive in a queue, and a trained value network scores the virtual machines and sends each task to one of them.</figcaption>
+</figure>
+
+### What the paper contributes
+
+- A **Double DQN scheduler** whose value network (81-128-128-15) scores 15 virtual machines for each task. Double DQN separates choosing an action from evaluating it, which mitigates the overestimation of Q-values.
+- An **81-dimensional continuous state** and a **UCB-inspired exploration strategy**, aimed at **makespan, modeled energy and load balance** together.
+- An **evaluation on CloudSim 7G** over five workloads of 100 to 1,000 tasks with five seeds each, 125 simulation runs in all, against Random, Round Robin, particle swarm optimization (PSO) and UQRL, a Q-learning scheduler with UCB exploration.
+- An **implementation in Java 21** without an external machine-learning library, so it integrates with CloudSim-based systems.
+
+### Why this matters
+
+- **The scheduler has the shortest makespan at every workload size tested.** The makespan is 66.3 to 82.2 percent lower than with Random and 7.9 to 56.8 percent lower than with UQRL. The lead over UQRL is widest at 100 tasks and narrowest at 1,000.
+- **The energy result comes with a caveat the paper states itself.** Total energy is 64 to 80 percent lower than with Random, but it is estimated under a linear power model, and much of the difference follows from the shorter makespan. The separate effect of the energy term in the reward was not isolated.
+- **The objective decides the winner.** UQRL has the lower mean task execution time at larger scales, so the better scheduler depends on whether the whole batch or the average task matters more.
+- **The evidence comes from simulation.** The experiments use CloudSim with 15 virtual machines, so the percentages describe that setting and not a production cluster.
+
+**Publication record:** Published online on December 21, 2026 in the *Proceedings of the 2026 19th National Conference on Fundamental and Applied IT Research (FAIR)*, held in Ho Chi Minh City on October 8-9, 2026, pages 17-24 ([DOI](https://doi.org/10.1109/FAIR71071.2026.11826173), [IEEE Xplore](https://ieeexplore.ieee.org/document/11826173)).
+
+---
 <p class="news-date">December 10, 2026</p>
 
 ## Splitting a Fixed GPU Budget Between Replicas and Tensor Parallelism: A Stochastic Reward Net Study of LLM Serving in *IEEE Access*
@@ -31,7 +87,7 @@ A new open-access article in *IEEE Access*, led by Damsub Lim at Konkuk Universi
 - **Relaxing the binding resource helps only until the next resource binds.** For TP8 with a batch cap of 64 and a token budget of 512, the token budget blocks the head of the queue in half of the saturated time, yet a budget of 2,048 gains only 1.5% because the batch cap binds next, whereas a batch cap of 256 gains 12.5%. More KV memory raises throughput only where KV binds (up to 23% for TP2 at the defaults), and it does not lengthen queues, because the waiting capacity bounds the accepted waiting requests: twice and four times the KV capacity change the response time at 80% load by at most 0.2%.
 - **The evidence has stated limits.** Against the VIDUR simulator at 64 GPUs, which shares the model's iteration-time predictor, saturation throughput agrees within −5.9% to +3.4% in six configurations and within 1.8% at the default vLLM settings. On one shared, power-limited GPU running vLLM with Llama-3-8B, the model identifies the binding resource but overestimates capacity by 22% to 44% and underestimates response times near capacity. The study reports means only, so latency percentiles are left for future work, and validating tensor-parallel replicas on multi-GPU hardware is one of the extensions the paper names.
 
-**Publication record:** Published online on December 10, 2026 in *IEEE Access* as open access, in early access ahead of volume assignment ([DOI](https://doi.org/10.1109/ACCESS.2026.3762256), [IEEE Xplore](https://ieeexplore.ieee.org/document/11841061)).
+**Publication record:** Published online on December 10, 2026 in *IEEE Access* as open access, and now in its final version in Volume 14, pages 197591-197611 ([DOI](https://doi.org/10.1109/ACCESS.2026.3762256), [IEEE Xplore](https://ieeexplore.ieee.org/document/11841061)).
 
 ---
 <p class="news-date">November 27, 2026</p>
@@ -59,7 +115,7 @@ A new open-access article in *IEEE Access*, written with colleagues at HUIT and 
 - **A blocking requirement changes the answer.** It lowers the largest feasible pooled fraction in the design search, and under a one percent blocking threshold it moves the dominant cause of unavailability from the fabric to pool region failures in aggressive pooling. Faster clearance of latent errors raises availability, but adaptive clearance saves much less against a well-tuned constant rate than against a peak-sized one: for the assumed sinusoidal daily trace, 29.7 percent of the clearance intensity against the peak-sized rate and 8.1 percent against the tuned rate.
 - **Every result is a conditional what-if statement.** All rates are scenario assumptions drawn from non-CXL proxy studies, and restored capacity implies no recovery of application data. The agreement of the solver and the simulation verifies the implementation without validating it against deployed hardware, and the capacity reduction is an accounting assumption, not a measured saving. Calibration with error logs, incident records and request traces is the next step the paper names.
 
-**Publication record:** Published online on November 27, 2026 in *IEEE Access* as open access, in early access ahead of volume assignment ([DOI](https://doi.org/10.1109/ACCESS.2026.3758292), [IEEE Xplore](https://ieeexplore.ieee.org/document/11816077)).
+**Publication record:** Published online on November 27, 2026 in *IEEE Access* as open access, and now in its final version in Volume 14, pages 190591-190610 ([DOI](https://doi.org/10.1109/ACCESS.2026.3758292), [IEEE Xplore](https://ieeexplore.ieee.org/document/11816077)).
 
 ---
 <p class="news-date">August 28, 2026</p>

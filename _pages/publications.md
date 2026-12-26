@@ -8,7 +8,7 @@ author_profile: true
 
 <div class="page-lead">
   <p>Journal articles, conference papers, book contributions and preprints organized by research domain, with accepted papers that are about to appear.</p>
-  <p class="page-metadata">Last updated: December 23, 2026</p>
+  <p class="page-metadata">Last updated: December 26, 2026</p>
 </div>
 
 ## Publication Domain Overview
@@ -95,13 +95,13 @@ Data centers, virtualized servers, SDN, storage systems, cloud-fog-edge environm
 
 *Journal and book publications*
 
-26. <span class="pub-tag" id="pub-J56">[J56]</span> Lim, D., Nguyen, T. A., Nguyen, T.-L., Choi, E., Lee, J.-W., & Min, D. (2026). **Performance Quantification of Fixed-Budget Distributed LLM Serving Using Stochastic Reward Nets.** *IEEE Access* (early access). [doi:10.1109/ACCESS.2026.3762256](https://doi.org/10.1109/ACCESS.2026.3762256). [2026-12-10]
+26. <span class="pub-tag" id="pub-J56">[J56]</span> Lim, D., Nguyen, T. A., Nguyen, T.-L., Choi, E., Lee, J.-W., & Min, D. (2026). **Performance Quantification of Fixed-Budget Distributed LLM Serving Using Stochastic Reward Nets.** *IEEE Access*, 14, 197591--197611. [doi:10.1109/ACCESS.2026.3762256](https://doi.org/10.1109/ACCESS.2026.3762256). [2026-12-10]
 
-27. <span class="pub-tag" id="pub-J53">[J53]</span> Nguyen, T. A., Lim, D., Kyung, M., & Min, D. (2026). **Distributed Edge Storage Systems: Proactive High-Availability Microservices with Live Migration and Rejuvenation Strategies.** *Mathematics*, 14(10), 1704. [doi:10.3390/math14101704](https://doi.org/10.3390/math14101704). <span class="pub-metrics"><span class="pub-metric pub-metric--index">SCIE</span><span class="pub-metric pub-metric--q1">JCR Q1 &middot; Mathematics</span><span class="pub-metric pub-metric--plain">IF 2.2 (2024)</span></span> [2026-05-15]
+27. <span class="pub-tag" id="pub-J55">[J55]</span> Nguyen, T. A., Nguyen, T.-L., Lim, D., Min, D., & Lee, J.-W. (2026). **Dependability Quantification of CXL Memory Pools Using Stochastic Reward Nets.** *IEEE Access*, 14, 190591--190610. [doi:10.1109/ACCESS.2026.3758292](https://doi.org/10.1109/ACCESS.2026.3758292). [2026-11-27]
 
-28. <span class="pub-tag" id="pub-J55">[J55]</span> Nguyen, T. A., Nguyen, T.-L., Lim, D., Min, D., & Lee, J.-W. (2026). **Dependability Quantification of CXL Memory Pools Using Stochastic Reward Nets.** *IEEE Access* (early access). [doi:10.1109/ACCESS.2026.3758292](https://doi.org/10.1109/ACCESS.2026.3758292). [2026-11-27]
+28. <span class="pub-tag" id="pub-J54">[J54]</span> Santos, L. V. S. D., Silva, L. G. S. E., Alves, M. O., Feitosa Correia, L., Pereira, J. M. D. A., Lopes, L. S., Rego, P. A. L., Silva, F. A., Lim, D., Min, D., & Nguyen, T. A. (2026). **Stochastic Petri Net Modeling and Evaluation of Moving Target Defense With Decoy Servers and IP Address Shuffling.** *IEEE Access*, 14, 143840--143861. [doi:10.1109/ACCESS.2026.3728199](https://doi.org/10.1109/ACCESS.2026.3728199). [2026-08-28]
 
-29. <span class="pub-tag" id="pub-J54">[J54]</span> Santos, L. V. S. D., Silva, L. G. S. E., Alves, M. O., Feitosa Correia, L., Pereira, J. M. D. A., Lopes, L. S., Rego, P. A. L., Silva, F. A., Lim, D., Min, D., & Nguyen, T. A. (2026). **Stochastic Petri Net Modeling and Evaluation of Moving Target Defense With Decoy Servers and IP Address Shuffling.** *IEEE Access*, 14, 143840--143861. [doi:10.1109/ACCESS.2026.3728199](https://doi.org/10.1109/ACCESS.2026.3728199). [2026-08-28]
+29. <span class="pub-tag" id="pub-J53">[J53]</span> Nguyen, T. A., Lim, D., Kyung, M., & Min, D. (2026). **Distributed Edge Storage Systems: Proactive High-Availability Microservices with Live Migration and Rejuvenation Strategies.** *Mathematics*, 14(10), 1704. [doi:10.3390/math14101704](https://doi.org/10.3390/math14101704). <span class="pub-metrics"><span class="pub-metric pub-metric--index">SCIE</span><span class="pub-metric pub-metric--q1">JCR Q1 &middot; Mathematics</span><span class="pub-metric pub-metric--plain">IF 2.2 (2024)</span></span> [2026-05-15]
 
 30. <span class="pub-tag" id="pub-J51">[J51]</span> Lim, D., Nguyen, T. A., Min, D., & Kyung, M. (2025). **An SRN-based Availability Modeling and Analysis for Edge Computing Systems with Correlated Failures.** *Journal of The Korea Society of Computer and Information*, 30(12), 25--35. [doi:10.9708/jksci.2025.30.12.025](https://doi.org/10.9708/jksci.2025.30.12.025). [2025-12-31]
 
